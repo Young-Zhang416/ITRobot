@@ -8,6 +8,6 @@ embedding:
   model_name: BAAI/bge-m3
   device: cuda
 llm:
-  model_name: qwen-plus
+  model_name: qwen2.5:7b
 vm:
-  model_name: qwen-vl-plus
+  model_name: llava:7b

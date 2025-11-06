@@ -11,9 +11,7 @@ class ITChatbot:
     def __init__(self, config):
         self.config = config
 
-        self.api_key = config.get("api_key", os.getenv("DASHSCOPE_API_KEY"))
-        if not self.api_key:
-            raise ValueError("API key for DashScope is required.")
+        self.api_key = config.get("api_key", None)
         self.base_url = config.get("base_url", "https://dashscope.aliyuncs.com/compatible-mode/v1")
         
         logging.basicConfig(
