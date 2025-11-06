@@ -1,5 +1,5 @@
-./docs
-./rag_storage
+./docs/
+./rag_storage/
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
