@@ -8,8 +8,8 @@ from sentence_transformers import SentenceTransformer
 
 async def main():
     # Set up API configuration
-    api_key = "sk-local"
-    base_url = "http://localhost:11434/v1"  # Optional
+    api_key = os.getenv("DASHSCOPE_API_KEY", "sk-local")  # Replace with your API key or set as environment variable
+    base_url = "https://dashscope.aliyuncs.com/compatible-mode/v1"  # Replace with your base URL if needed
 
     # Create RAGAnything configuration
     config = RAGAnythingConfig(
@@ -24,7 +24,7 @@ async def main():
     # Define LLM model function
     def llm_model_func(prompt, system_prompt=None, history_messages=[], **kwargs):
         return openai_complete_if_cache(
-            "qwen2.5:14b-instruct",
+            "qwen-plus",
             prompt,
             system_prompt=system_prompt,
             history_messages=history_messages,
@@ -40,7 +40,7 @@ async def main():
         # If messages format is provided (for multimodal VLM enhanced query), use it directly
         if messages:
             return openai_complete_if_cache(
-                "qwen3-vl:2b",
+                "qwen-vl-plus",
                 "",
                 system_prompt=None,
                 history_messages=[],
@@ -52,7 +52,7 @@ async def main():
         # Traditional single image format
         elif image_data:
             return openai_complete_if_cache(
-                "qwen3-vl:2b",
+                "qwen-vl-plus",
                 "",
                 system_prompt=None,
                 history_messages=[],

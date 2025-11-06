@@ -1,5 +1,6 @@
 docs/
 rag_storage/
+rag_storage copy/
 output/
 # Byte-compiled / optimized / DLL files
 __pycache__/
