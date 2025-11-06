@@ -1,0 +1,13 @@
+working_dir: ./rag_storage
+parser: mineru
+parse_method: auto
+enable_image_processing: true
+enable_table_processing: true
+enable_equation_processing: true
+embedding:
+  model_name: BAAI/bge-m3
+  device: cuda
+llm:
+  model_name: qwen-plus
+vm:
+  model_name: qwen-vl-plus

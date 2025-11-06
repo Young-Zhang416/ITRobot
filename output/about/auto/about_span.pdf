@@ -1,0 +1,337 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 595.276 841.89 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 7 0 R
+/F2 8 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/CropBox [ 0 0 595.276 841.89 ]
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 4383
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 78 751.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 10 Tf 12 TL /F2 10 Tf 12 TL (nnnnn) Tj /F1 10 Tf 12 TL T* ET
+Q
+Q
+q
+1 0 0 1 78 748.8898 cm
+Q
+q
+1 0 0 1 78 736.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 10 Tf 12 TL (**********) Tj T* ET
+Q
+Q
+q
+1 0 0 1 78 733.8898 cm
+Q
+q
+1 0 0 1 78 727.8898 cm
+Q
+q
+1 0 0 1 78 715.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 10 Tf 12 TL (Python ) Tj /F2 10 Tf 12 TL (nnnnn) Tj /F1 10 Tf 12 TL ( Sphinx ) Tj /F2 10 Tf 12 TL (n) Tj /F1 10 Tf 12 TL ( reStructuredText ) Tj /F2 10 Tf 12 TL (nnnnn) Tj /F1 10 Tf 12 TL (*Sphinx* ) Tj /F2 10 Tf 12 TL (nnn) Tj /F1 10 Tf 12 TL T* ET
+Q
+Q
+q
+1 0 0 1 78 712.8898 cm
+Q
+q
+1 0 0 1 78 700.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 10 Tf 12 TL /F2 10 Tf 12 TL (nnnn) Tj /F1 10 Tf 12 TL ( Python ) Tj /F2 10 Tf 12 TL (nnnnnnnnnnnn) Tj /F1 10 Tf 12 TL T* ET
+Q
+Q
+q
+1 0 0 1 78 697.8898 cm
+Q
+q
+1 0 0 1 78 691.8898 cm
+Q
+q
+1 0 0 1 78 679.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 10 Tf 12 TL /F2 10 Tf 12 TL (nnnnnnnnnnnnnnnnnnnnnnnnn) Tj /F1 10 Tf 12 TL ( Python ) Tj /F2 10 Tf 12 TL (nnnnnn) Tj /F1 10 Tf 12 TL T* ET
+Q
+Q
+q
+1 0 0 1 78 676.8898 cm
+Q
+q
+1 0 0 1 78 664.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 10 Tf 12 TL /F2 10 Tf 12 TL (nnnnnnnnnnn) Tj /F1 10 Tf 12 TL ( ) Tj /F2 10 Tf 12 TL (nnnn) Tj /F1 10 Tf 12 TL ( ) Tj /F2 10 Tf 12 TL (nnnnnnnnnnnnnnnnnnn) Tj /F1 10 Tf 12 TL T* ET
+Q
+Q
+q
+1 0 0 1 78 661.8898 cm
+Q
+q
+1 0 0 1 78 655.8898 cm
+Q
+q
+1 0 0 1 78 643.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 10 Tf 12 TL /F2 10 Tf 12 TL (nnnnn) Tj /F1 10 Tf 12 TL T* ET
+Q
+Q
+q
+1 0 0 1 78 640.8898 cm
+Q
+q
+1 0 0 1 78 634.8898 cm
+Q
+q
+1 0 0 1 78 622.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 10 Tf 12 TL (* Fred L. Drake, Jr.) Tj /F2 10 Tf 12 TL (nnn) Tj /F1 10 Tf 12 TL ( Python ) Tj /F2 10 Tf 12 TL (nnnnnnnnnnnnnnnnnn) Tj /F1 10 Tf 12 TL T* ET
+Q
+Q
+q
+1 0 0 1 78 619.8898 cm
+Q
+q
+1 0 0 1 78 613.8898 cm
+Q
+q
+1 0 0 1 78 601.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 10 Tf 12 TL (* ) Tj /F2 10 Tf 12 TL (nnnn) Tj /F1 10 Tf 12 TL ( reStructuredText ) Tj /F2 10 Tf 12 TL (n) Tj /F1 10 Tf 12 TL ( Docutils ) Tj /F2 10 Tf 12 TL (nnn) Tj /F1 10 Tf 12 TL ( Docutils ) Tj /F2 10 Tf 12 TL (nnn) Tj /F1 10 Tf 12 TL T* ET
+Q
+Q
+q
+1 0 0 1 78 598.8898 cm
+Q
+q
+1 0 0 1 78 592.8898 cm
+Q
+q
+1 0 0 1 78 580.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 10 Tf 12 TL (* Fredrik Lundh ) Tj /F2 10 Tf 12 TL (n) Tj /F1 10 Tf 12 TL ( Alternative Python Reference ) Tj /F2 10 Tf 12 TL (nnnn) Tj /F1 10 Tf 12 TL ( Sphinx ) Tj /F2 10 Tf 12 TL (nnn) Tj /F1 10 Tf 12 TL T* ET
+Q
+Q
+q
+1 0 0 1 78 577.8898 cm
+Q
+q
+1 0 0 1 78 565.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 10 Tf 12 TL /F2 10 Tf 12 TL (nnnnnn) Tj /F1 10 Tf 12 TL T* ET
+Q
+Q
+q
+1 0 0 1 78 562.8898 cm
+Q
+q
+1 0 0 1 78 556.8898 cm
+Q
+q
+1 0 0 1 78 550.8898 cm
+Q
+q
+1 0 0 1 78 538.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 10 Tf 12 TL (Python ) Tj /F2 10 Tf 12 TL (nnnnnn) Tj /F1 10 Tf 12 TL T* ET
+Q
+Q
+q
+1 0 0 1 78 535.8898 cm
+Q
+q
+1 0 0 1 78 523.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 10 Tf 12 TL (===================) Tj T* ET
+Q
+Q
+q
+1 0 0 1 78 520.8898 cm
+Q
+q
+1 0 0 1 78 514.8898 cm
+Q
+q
+1 0 0 1 78 502.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 10 Tf 12 TL /F2 10 Tf 12 TL (nnnn) Tj /F1 10 Tf 12 TL ( Python ) Tj /F2 10 Tf 12 TL (nnn) Tj /F1 10 Tf 12 TL (Python ) Tj /F2 10 Tf 12 TL (nnnn) Tj /F1 10 Tf 12 TL ( Python ) Tj /F2 10 Tf 12 TL (nnnnnnnnn) Tj /F1 10 Tf 12 TL ( Python) Tj T* ET
+Q
+Q
+q
+1 0 0 1 78 499.8898 cm
+Q
+q
+1 0 0 1 78 487.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 10 Tf 12 TL /F2 10 Tf 12 TL (nnnnnn) Tj /F1 10 Tf 12 TL ( Misc/ACKS ) Tj /F2 10 Tf 12 TL (nnnnnnnnnnn) Tj /F1 10 Tf 12 TL T* ET
+Q
+Q
+q
+1 0 0 1 78 484.8898 cm
+Q
+q
+1 0 0 1 78 478.8898 cm
+Q
+q
+1 0 0 1 78 466.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 10 Tf 12 TL /F2 10 Tf 12 TL (nn) Tj /F1 10 Tf 12 TL ( Python ) Tj /F2 10 Tf 12 TL (nnnnnnnnn) Tj /F1 10 Tf 12 TL (Python ) Tj /F2 10 Tf 12 TL (nnnnnnnnnn) Tj /F1 10 Tf 12 TL (\227\227) Tj /F2 10 Tf 12 TL (nnnnn) Tj /F1 10 Tf 12 TL T* ET
+Q
+Q
+q
+1 0 0 1 78 463.8898 cm
+Q
+q
+1 0 0 1 78 457.8898 cm
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.276 841.89 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 0 0 RG
+n
+74 711.89 304 18 re
+S
+1 0 0 RG
+n
+75 619.89 179 17 re
+S
+1 0 0 RG
+n
+74 598.89 258 18 re
+S
+1 0 0 RG
+n
+75 576.89 309 18 re
+S
+1 0.8 0 RG
+n
+75 665.89 277 26 re
+S
+1 0.8 0 RG
+n
+77 538.89 81 12 re
+S
+1 0.8 0 RG
+n
+75 466.89 299 49 re
+S
+0.619608 0.619608 0.619608 RG
+n
+77 740.89 41 8 re
+S
+Q
+
+
+endstream
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /ZapfDingbats
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000113 00000 n 
+0000000162 00000 n 
+0000000434 00000 n 
+0000004869 00000 n 
+0000004976 00000 n 
+0000005083 00000 n 
+trailer
+<<
+/Size 9
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+5166
+%%EOF

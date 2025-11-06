@@ -1,0 +1,8033 @@
+{
+  "doc-77afaa93194a01207de42e866b0e6f44": {
+    "relation_pairs": [
+      [
+        "Metadata Note",
+        "Preprint"
+      ],
+      [
+        "CLIP-based Reconstruction Performance Comparison (table)",
+        "Continuous Features"
+      ],
+      [
+        "Podell et al.",
+        "SDXL"
+      ],
+      [
+        "Character 2",
+        "Discarded Content"
+      ],
+      [
+        "Section C.2",
+        "Training Stage Ablation Study for UniLIP (table)"
+      ],
+      [
+        "CLIP",
+        "Lr Decay"
+      ],
+      [
+        "Emu2",
+        "UniLIP Model"
+      ],
+      [
+        "Style",
+        "UniLIP-3B"
+      ],
+      [
+        "Peer Review",
+        "preprint_status_notification (discarded)"
+      ],
+      [
+        "InternVL3",
+        "UniLIP"
+      ],
+      [
+        "Discarded Content",
+        "Discarded Content Analysis"
+      ],
+      [
+        "Knowledge Retrieval System",
+        "Preprint"
+      ],
+      [
+        "Diffusion Transformer",
+        "UniLIP Image Reconstruction Equation (equation)"
+      ],
+      [
+        "Composite Animal Image",
+        "Fantastical Lion-Like Creature"
+      ],
+      [
+        "Emu2",
+        "Image Reconstruction"
+      ],
+      [
+        "Cultural Studies",
+        "Taoist Emblems of Balance and Harmony (image)"
+      ],
+      [
+        "DiT",
+        "Dual-Condition Framework"
+      ],
+      [
+        "Multimodal Large Language Models",
+        "Visual Understanding Benchmarks"
+      ],
+      [
+        "Document Layout",
+        "Scientific Detail Extraction"
+      ],
+      [
+        "Connector",
+        "Multi-Modal Hidden States"
+      ],
+      [
+        "Bounding Box",
+        "preprint_status_notification (discarded)"
+      ],
+      [
+        "AnyEdit",
+        "Stage Two Composite Loss Function (equation)"
+      ],
+      [
+        "Feature Dimension",
+        "UniLIP Image Reconstruction Equation (equation)"
+      ],
+      [
+        "Discarded Content",
+        "Footnote Marker"
+      ],
+      [
+        "Low-Angle Shot",
+        "Skateboard"
+      ],
+      [
+        "Wildlife Composition (image)",
+        "Zebra"
+      ],
+      [
+        "Anthropomorphic Pineapple Drivers (image)",
+        "Visual Analysis"
+      ],
+      [
+        "Self-Distillation Objective",
+        "Stage 1"
+      ],
+      [
+        "Clear Sky",
+        "Skateboarding Action Series (image)"
+      ],
+      [
+        "Esser et al.",
+        "SD3-Medium"
+      ],
+      [
+        "Bounding Box Coordinates",
+        "empty_citation_marker_discarded (discarded)"
+      ],
+      [
+        "Harmon",
+        "Table 4: Evaluation of text-to-image generation ability on GenEval and WISE benchmark (table)"
+      ],
+      [
+        "PDF Parsing",
+        "left-margin layout artifact (discarded)"
+      ],
+      [
+        "Document Layout",
+        "empty_positional_discarded_fragment_p15 (discarded)"
+      ],
+      [
+        "Knowledge Retrieval Systems",
+        "discarded_citation_marker_12 (discarded)"
+      ],
+      [
+        "GPT-4o",
+        "UniLIP-3B"
+      ],
+      [
+        "First Emblem",
+        "Taoist Emblems of Balance and Harmony (image)"
+      ],
+      [
+        "Content Flow",
+        "discarded_section_number_3 (discarded)"
+      ],
+      [
+        "MMVP",
+        "UniLIP"
+      ],
+      [
+        "Bounding Box",
+        "discarded_page_number_indicator_19 (discarded)"
+      ],
+      [
+        "Non Peer Reviewed Source",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Ablation Study of Dual-Condition Architecture in UniLIP-1B (table)",
+        "Query Embedding"
+      ],
+      [
+        "Numeric Character 6",
+        "discarded_page_number_or_label_6 (discarded)"
+      ],
+      [
+        "Page Index",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Document Structure Analysis",
+        "Empty Formatting Artifact on Page 10 (discarded)"
+      ],
+      [
+        "Bounding Box",
+        "spurious_page_number_artifact (discarded)"
+      ],
+      [
+        "Podell et al.",
+        "Table_13_WISE_Knowledge_Reasoning_Comparison (table)"
+      ],
+      [
+        "List Index",
+        "discarded_citation_marker_12 (discarded)"
+      ],
+      [
+        "Latex Format",
+        "Mathematical Equation"
+      ],
+      [
+        "Space Knowledge",
+        "UniLIP-3B"
+      ],
+      [
+        "Knowledge Retrieval System",
+        "orphaned_page_number_9 (discarded)"
+      ],
+      [
+        "Image",
+        "Panel 2"
+      ],
+      [
+        "UniLIP",
+        "discarded_page_number_artifact_18 (discarded)"
+      ],
+      [
+        "Image Editing",
+        "Pineapple Wearing Goggles In Vehicle"
+      ],
+      [
+        "MMMU",
+        "Visual Understanding Performance Comparison (table)"
+      ],
+      [
+        "CLIP-based Reconstruction Performance Comparison (table)",
+        "UniLIP"
+      ],
+      [
+        "Halloween-Themed Visual Narrative (image)",
+        "Man"
+      ],
+      [
+        "CLIP-Based Image Reconstruction",
+        "DualViTok"
+      ],
+      [
+        "Page 6",
+        "orphaned_page_number_7 (discarded)"
+      ],
+      [
+        "Connector",
+        "Query Embeddings"
+      ],
+      [
+        "Understanding-Only Models",
+        "Visual Understanding Performance Comparison (table)"
+      ],
+      [
+        "Qu et al.",
+        "TokenFlow-B"
+      ],
+      [
+        "CLIP",
+        "Two Stage"
+      ],
+      [
+        "Training Stage 2",
+        "UniLIP"
+      ],
+      [
+        "Chen et al.",
+        "InternVL2.5"
+      ],
+      [
+        "Composite Loss Function",
+        "Multi-Objective Optimization"
+      ],
+      [
+        "Panel 1",
+        "Visual Style"
+      ],
+      [
+        "Crust",
+        "image_1c14184142729d5ee09c7601acaf6d8b"
+      ],
+      [
+        "Reproducibility Statement",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Table 11: Ablation of Distillation Loss Types and Weights in UniLIP (table)",
+        "UniLIP Model"
+      ],
+      [
+        "ImgEdit Benchmark",
+        "UniLIP-3B"
+      ],
+      [
+        "Adversarial Training",
+        "Loss Function"
+      ],
+      [
+        "Footnote Marker",
+        "orphaned_citation_marker_14 (discarded)"
+      ],
+      [
+        "FLUX.i-dev",
+        "Position"
+      ],
+      [
+        "Representation Learning",
+        "Stage 1 Reconstruction Loss (equation)"
+      ],
+      [
+        "Document Processing Error",
+        "discarded_page_number_artifact_17 (discarded)"
+      ],
+      [
+        "Dual-Condition Framework",
+        "ImgEdit Benchmark Performance Comparison (table)"
+      ],
+      [
+        "Figure 7",
+        "Frozen CLIP"
+      ],
+      [
+        "Overall Score",
+        "Table_13_WISE_Knowledge_Reasoning_Comparison (table)"
+      ],
+      [
+        "Inference Latency",
+        "Table 9"
+      ],
+      [
+        "Image Manipulation Instructions",
+        "preprint_status_notice_page20 (discarded)"
+      ],
+      [
+        "DiT",
+        "Generated Image"
+      ],
+      [
+        "Knowledge Distillation",
+        "UniLIP Stage 2 Self-Distillation Loss (equation)"
+      ],
+      [
+        "Generative Flexibility",
+        "Table 11: Ablation of Distillation Loss Types and Weights in UniLIP (table)"
+      ],
+      [
+        "Visual Understanding Performance Comparison (table)",
+        "Wu et al."
+      ],
+      [
+        "Bbox",
+        "Discarded Content"
+      ],
+      [
+        "Blue Dragon",
+        "Dragon-to-Cat Visual Comparison (image)"
+      ],
+      [
+        "Pagination Artifact",
+        "page_transition_artifact_8 (discarded)"
+      ],
+      [
+        "Cheetah",
+        "Wildlife Composition (image)"
+      ],
+      [
+        "Section F",
+        "preprint_status_disclaimer (discarded)"
+      ],
+      [
+        "Beverage Presentation",
+        "Tropical Smoothie"
+      ],
+      [
+        "Panel 3",
+        "Young Witch"
+      ],
+      [
+        "Understanding And Generation Models",
+        "Understanding-Only Models"
+      ],
+      [
+        "Ablation Study of Image Tokenizers for Reference and Target Images (table)",
+        "UniLIP Framework"
+      ],
+      [
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)",
+        "Understanding And Generation Integration"
+      ],
+      [
+        "Discarded Content Analysis",
+        "discarded_page_number_artifact_17 (discarded)"
+      ],
+      [
+        "32× Compression Ratio",
+        "UniLIP Image Reconstruction Equation (equation)"
+      ],
+      [
+        "Classifier-Free Guidance",
+        "UniLIP"
+      ],
+      [
+        "LaTeX-Generated Manuscript",
+        "Preprint Under Review"
+      ],
+      [
+        "Chemistry Knowledge",
+        "Table_13_WISE_Knowledge_Reasoning_Comparison (table)"
+      ],
+      [
+        "Inference Latency",
+        "Table 9: Inference latency (s) comparison (table)"
+      ],
+      [
+        "Figure 5",
+        "Qualitative Results of Image Generation and Editing (image)"
+      ],
+      [
+        "Data Integrity Review",
+        "Discarded Content"
+      ],
+      [
+        "CLIP-based Reconstruction Performance Comparison (table)",
+        "VILA-U"
+      ],
+      [
+        "CLIP Visual Encoder",
+        "UniLIP"
+      ],
+      [
+        "Knowledge Retrieval Systems",
+        "Preprint. Under Review."
+      ],
+      [
+        "Pixel Decoder",
+        "UniLIP Reconstruction Training Diagram (image)"
+      ],
+      [
+        "32× Compression Ratio",
+        "UniLIP"
+      ],
+      [
+        "OCR",
+        "discarded_page_number_artifact_18 (discarded)"
+      ],
+      [
+        "Show-o2",
+        "Table 4: Evaluation of text-to-image generation ability on GenEval and WISE benchmark (table)"
+      ],
+      [
+        "CLIP",
+        "Reconstruction and Understanding Performance Comparison of UniLIP vs. Frozen CLIP (table)"
+      ],
+      [
+        "Transfusion",
+        "UniLIP"
+      ],
+      [
+        "ImgEdit Benchmark Performance Comparison (table)",
+        "Zhang Et Al."
+      ],
+      [
+        "Qu Et Al.",
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)"
+      ],
+      [
+        "Dual-Condition Framework",
+        "UniLIP-1B"
+      ],
+      [
+        "Page 1",
+        "discarded_page_number_2 (discarded)"
+      ],
+      [
+        "Qu et al.",
+        "TokenFlow-XL"
+      ],
+      [
+        "Ablation Study of Reconstruction Training Strategies in UniLIP (table)",
+        "Multimodal Understanding"
+      ],
+      [
+        "Dual-Condition Architecture for Image Editing (diagram)",
+        "Noise"
+      ],
+      [
+        "Deng et al.",
+        "Visual Understanding Performance Comparison (table)"
+      ],
+      [
+        "Camera-Ready Version",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Learned Perceptual Image Patch Similarity Loss",
+        "Multi-Objective Optimization Criterion"
+      ],
+      [
+        "Evergreen Forest",
+        "Rushing River"
+      ],
+      [
+        "Page 17",
+        "Preprint. Under Review."
+      ],
+      [
+        "Figure 5",
+        "Image Generation"
+      ],
+      [
+        "Computational Vision Research",
+        "preprint_status_notice_page20 (discarded)"
+      ],
+      [
+        "Dual-Condition Architecture",
+        "manuscript_status_notice (discarded)"
+      ],
+      [
+        "Multimodal AI Research",
+        "preprint_status_notice_page20 (discarded)"
+      ],
+      [
+        "Discarded Content",
+        "Page 5"
+      ],
+      [
+        "Discarded Content",
+        "Reconstruction Training"
+      ],
+      [
+        "Performance Metrics",
+        "orphaned_page_number_7 (discarded)"
+      ],
+      [
+        "Tang et al., 2025",
+        "manuscript_status_watermark (discarded)"
+      ],
+      [
+        "Birdhouse Image",
+        "CLIP-Based Reconstruction Methods Comparison (scientific diagram)"
+      ],
+      [
+        "Preprint Under Review",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Soft Lighting",
+        "Whimsical Feline Garden Series (illustrative digital art)"
+      ],
+      [
+        "Composite Artwork",
+        "Text-To-Image Generation"
+      ],
+      [
+        "CLIP-Based Reconstruction Methods Comparison (scientific diagram)",
+        "PSNR"
+      ],
+      [
+        "Document Layout Parsing Error",
+        "PDF-to-Text Conversion"
+      ],
+      [
+        "Table 6",
+        "UniLIP"
+      ],
+      [
+        "Spirituality",
+        "Third Emblem"
+      ],
+      [
+        "Discarded Content Analysis",
+        "Spatially Localized Segment"
+      ],
+      [
+        "BLIP3-o-8B",
+        "UniLIP"
+      ],
+      [
+        "Knowledge Retrieval",
+        "page_transition_artifact_8 (discarded)"
+      ],
+      [
+        "Image Generation",
+        "Skeleton Reading A Book Amidst Flowers"
+      ],
+      [
+        "Visual Understanding Performance Comparison (table)",
+        "Zhu et al."
+      ],
+      [
+        "ImgEdit Benchmark",
+        "Step1X-Edit"
+      ],
+      [
+        "Bounding Box",
+        "discarded_preprint_notice (discarded)"
+      ],
+      [
+        "Dragon-to-Cat Visual Comparison (image)",
+        "Orange Tabby Cat"
+      ],
+      [
+        "Preprint",
+        "Under Review"
+      ],
+      [
+        "Table 11: Ablation of Distillation Loss Types and Weights in UniLIP (table)",
+        "TextVQA"
+      ],
+      [
+        "Janus-Pro",
+        "Table 4: Evaluation of text-to-image generation ability on GenEval and WISE benchmark (table)"
+      ],
+      [
+        "Composite Animal Image",
+        "Wolf"
+      ],
+      [
+        "BLIP3-O-4B",
+        "Overall Score"
+      ],
+      [
+        "Chen et al.",
+        "PixArt-α"
+      ],
+      [
+        "Academic Publishing Workflow",
+        "preprint_status_notification (discarded)"
+      ],
+      [
+        "Training Stage Ablation Study for UniLIP (table)",
+        "WISE"
+      ],
+      [
+        "Mountain Forest Cabin Landscape (image)",
+        "Mountain Range"
+      ],
+      [
+        "Pagination Convention",
+        "orphaned_page_number_9 (discarded)"
+      ],
+      [
+        "Experimental Outcomes",
+        "UniLIP Architecture"
+      ],
+      [
+        "Dual-Condition Architecture",
+        "Multimodal Hidden States"
+      ],
+      [
+        "Image-Editing Directives",
+        "discarded_page_number_indicator_19 (discarded)"
+      ],
+      [
+        "MetaMorph",
+        "Tong et al."
+      ],
+      [
+        "Adversarial Training",
+        "Stage Two Composite Loss Function (equation)"
+      ],
+      [
+        "CLIP-based Reconstruction Performance Comparison (table)",
+        "Huang Et Al."
+      ],
+      [
+        "DALLE-2",
+        "Position"
+      ],
+      [
+        "Discarded Content",
+        "Pagination Artifact"
+      ],
+      [
+        "Transformer Backbone",
+        "UniLIP"
+      ],
+      [
+        "MagicBrush",
+        "UniLIP"
+      ],
+      [
+        "Mean Squared Error",
+        "UniLIP Stage 2 Self-Distillation Loss (equation)"
+      ],
+      [
+        "Target Image Encoder",
+        "WISE"
+      ],
+      [
+        "CLIP",
+        "Visual Comparison"
+      ],
+      [
+        "CLIP",
+        "Figure 10"
+      ],
+      [
+        "Peer Review",
+        "Preprint. Under Review."
+      ],
+      [
+        "Document Layout Parsing Error",
+        "discarded_section_number_3 (discarded)"
+      ],
+      [
+        "Black Bear",
+        "Visual Comparison"
+      ],
+      [
+        "TokenFlow-B",
+        "Visual Understanding Performance Comparison (table)"
+      ],
+      [
+        "Show-O",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Dual-Condition Architecture",
+        "Query Embedding"
+      ],
+      [
+        "Page 12",
+        "Reference List"
+      ],
+      [
+        "Anthropomorphic Pineapple Drivers (image)",
+        "Sunglasses"
+      ],
+      [
+        "Decorated Cake",
+        "Pixel Decoder"
+      ],
+      [
+        "Bounding Box",
+        "preprint_status_disclaimer (discarded)"
+      ],
+      [
+        "Page 16",
+        "preprint_status_disclaimer (discarded)"
+      ],
+      [
+        "Janus-Pro-1B",
+        "Table 9: Inference latency (s) comparison (table)"
+      ],
+      [
+        "Preprint. Under Review.",
+        "Unified Architectures"
+      ],
+      [
+        "Reconstruction and Understanding Performance Comparison of UniLIP vs. Frozen CLIP (table)",
+        "UniLIP"
+      ],
+      [
+        "Bounding Box",
+        "Preprint. Under Review."
+      ],
+      [
+        "CLIP-Based Reconstruction Methods Comparison (scientific diagram)",
+        "Self-Distillation Constraints"
+      ],
+      [
+        "CLIP-based Reconstruction Performance Comparison (table)",
+        "Self-Distillation"
+      ],
+      [
+        "Page 16",
+        "Preprint. Under Review."
+      ],
+      [
+        "Table 11",
+        "Table 11: Ablation of Distillation Loss Types and Weights in UniLIP (table)"
+      ],
+      [
+        "CLIP-based Reconstruction Performance Comparison (table)",
+        "DualViTok"
+      ],
+      [
+        "UniLIP Framework",
+        "UniLIP Stage 2 Self-Distillation Loss (equation)"
+      ],
+      [
+        "Reconstruction Loss",
+        "Reconstruction Training Loss and Performance Curves (scientific figure)"
+      ],
+      [
+        "Bounding Box",
+        "Page 16"
+      ],
+      [
+        "Understanding",
+        "UniLIP Model"
+      ],
+      [
+        "Automated Parsing Systems",
+        "spurious_page_number_artifact (discarded)"
+      ],
+      [
+        "Data Incompleteness",
+        "orphaned_citation_marker_14 (discarded)"
+      ],
+      [
+        "UniLIP",
+        "empty_citation_marker_discarded (discarded)"
+      ],
+      [
+        "Image Generation",
+        "Qualitative Results of Image Generation and Editing (image)"
+      ],
+      [
+        "Generative Prompts",
+        "discarded_instruction_fragment_page19 (discarded)"
+      ],
+      [
+        "Conclusion Section",
+        "orphaned_page_number_9 (discarded)"
+      ],
+      [
+        "MSE",
+        "Table 11: Ablation of Distillation Loss Types and Weights in UniLIP (table)"
+      ],
+      [
+        "Discarded Content",
+        "PDF Rendering"
+      ],
+      [
+        "Single Obj.",
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)"
+      ],
+      [
+        "Ablation Study of Reconstruction Training Strategies in UniLIP (table)",
+        "Catastrophic Failure In Understanding"
+      ],
+      [
+        "Multimodal AI",
+        "manuscript_status_watermark (discarded)"
+      ],
+      [
+        "Table 4",
+        "UniLIP"
+      ],
+      [
+        "Preprint. Under Review.",
+        "Reproducibility Statement"
+      ],
+      [
+        "Document Formatting",
+        "orphaned_page_number_9 (discarded)"
+      ],
+      [
+        "Academic Preprint",
+        "Qualitative Evaluations"
+      ],
+      [
+        "Table_13_WISE_Knowledge_Reasoning_Comparison (table)",
+        "VILA-U-7B"
+      ],
+      [
+        "Discarded Content",
+        "OCR Processing"
+      ],
+      [
+        "Bounding Box",
+        "Discarded Content"
+      ],
+      [
+        "Ablation Study of Reconstruction Training Strategies in UniLIP (table)",
+        "SSIM"
+      ],
+      [
+        "UniLIP",
+        "orphaned_page_marker_5 (discarded)"
+      ],
+      [
+        "Generative Ai",
+        "Scholarly Work"
+      ],
+      [
+        "Table 5",
+        "discarded_page_number_or_label_6 (discarded)"
+      ],
+      [
+        "Knowledge Distillation",
+        "Self-Distillation Constraint"
+      ],
+      [
+        "Provenance Tracking",
+        "manuscript_status_watermark (discarded)"
+      ],
+      [
+        "Ablation Study of Dual-Condition Architecture in UniLIP-1B (table)",
+        "ImgEdit"
+      ],
+      [
+        "Dual-Condition Framework",
+        "UniLIP-3B"
+      ],
+      [
+        "Page 17",
+        "manuscript_status_header (discarded)"
+      ],
+      [
+        "SD3-Medium",
+        "Table 4: Evaluation of text-to-image generation ability on GenEval and WISE benchmark (table)"
+      ],
+      [
+        "Image Of Philosophical Emblems",
+        "Spirituality"
+      ],
+      [
+        "Janus-Pro-7B",
+        "Position"
+      ],
+      [
+        "Text-To-Image Generation",
+        "Whimsical Feline Garden Series (illustrative digital art)"
+      ],
+      [
+        "Inference Latency",
+        "UniLIP-1B"
+      ],
+      [
+        "Discarded Content Analysis",
+        "preprint_status_note (discarded)"
+      ],
+      [
+        "Discarded Content",
+        "Typographical Remnant"
+      ],
+      [
+        "UniLIP-3B",
+        "Visual Understanding Performance Comparison (table)"
+      ],
+      [
+        "Concrete Surface",
+        "Skateboarder"
+      ],
+      [
+        "Table_13_WISE_Knowledge_Reasoning_Comparison (table)",
+        "World Knowledge Reasoning"
+      ],
+      [
+        "Red Tram",
+        "Urban Area"
+      ],
+      [
+        "Data Curation",
+        "Discarded Content"
+      ],
+      [
+        "Training Stage 1",
+        "UniLIP"
+      ],
+      [
+        "Section 3.1",
+        "empty_citation_marker_discarded (discarded)"
+      ],
+      [
+        "UniLIP-3B",
+        "World Knowledge Reasoning"
+      ],
+      [
+        "Figure 7",
+        "Qualitative Comparison"
+      ],
+      [
+        "ImgEdit Benchmark Performance Comparison (table)",
+        "UniWorld-V1"
+      ],
+      [
+        "BAGEL",
+        "Counting"
+      ],
+      [
+        "PixArt-α",
+        "Table 4: Evaluation of text-to-image generation ability on GenEval and WISE benchmark (table)"
+      ],
+      [
+        "Discarded Content",
+        "Layout Analysis"
+      ],
+      [
+        "ImgEdit Benchmark Performance Comparison (table)",
+        "UltraEdit"
+      ],
+      [
+        "Semantic Indexing",
+        "page_number_13_marker (discarded)"
+      ],
+      [
+        "Discarded Content",
+        "Semantic Indexing"
+      ],
+      [
+        "BLIP3-o-8B",
+        "Chen et al."
+      ],
+      [
+        "Image Editing Results",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Vision-Language Systems",
+        "page_number_13_marker (discarded)"
+      ],
+      [
+        "Flower Garden",
+        "Shed"
+      ],
+      [
+        "Dual-Condition Generation",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Conclusion",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Preprint. Under Review.",
+        "arXiv"
+      ],
+      [
+        "Huang et al.",
+        "Table 4: Evaluation of text-to-image generation ability on GenEval and WISE benchmark (table)"
+      ],
+      [
+        "Preprint Under Review",
+        "UniLIP Framework"
+      ],
+      [
+        "Harmon-1.5B",
+        "Inference Steps"
+      ],
+      [
+        "Dual-Condition Architecture for Image Editing (diagram)",
+        "Trainable Text Token"
+      ],
+      [
+        "SD3-Medium",
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)"
+      ],
+      [
+        "Abstract Dark Backdrop",
+        "Singer Performance Sequence (image)"
+      ],
+      [
+        "Figure 6",
+        "Reconstruction Training Loss and Performance Curves (scientific figure)"
+      ],
+      [
+        "SEED-X",
+        "Visual Understanding Performance Comparison (table)"
+      ],
+      [
+        "MMMU",
+        "UniLIP-3B"
+      ],
+      [
+        "Discarded Content",
+        "OCR Extraction"
+      ],
+      [
+        "Figure 10",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Dark Pants",
+        "Skateboarding Action Series (image)"
+      ],
+      [
+        "Content Extraction System",
+        "Discarded Content"
+      ],
+      [
+        "Discarded Content Analysis",
+        "Limitations Of LLMs"
+      ],
+      [
+        "Whimsical Feline Garden Series (illustrative digital art)",
+        "White And Orange Tabby Cat"
+      ],
+      [
+        "African Savanna",
+        "Cheetah"
+      ],
+      [
+        "Image Composition",
+        "Serene Atmosphere"
+      ],
+      [
+        "Discarded Content",
+        "Page 1"
+      ],
+      [
+        "Academic Paper Appendix",
+        "Discarded Content"
+      ],
+      [
+        "Document Processing",
+        "OCR"
+      ],
+      [
+        "Reconstruction Training Loss and Performance Curves (scientific figure)",
+        "Subplot (b)"
+      ],
+      [
+        "Dual-Condition Framework",
+        "UniLIP"
+      ],
+      [
+        "PixArt-α",
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)"
+      ],
+      [
+        "Pixel Decoder",
+        "Quantization Method"
+      ],
+      [
+        "GenEval",
+        "Position"
+      ],
+      [
+        "Geological Cross-Sections",
+        "Unilip"
+      ],
+      [
+        "GPT-4o",
+        "OpenAI"
+      ],
+      [
+        "Straw Hat",
+        "Whimsical Feline Garden Series (illustrative digital art)"
+      ],
+      [
+        "CLIP-Based Image Reconstruction",
+        "Tokenflow"
+      ],
+      [
+        "Five Abstract Paintings (image)",
+        "Jackson Pollock"
+      ],
+      [
+        "Document Formatting",
+        "spurious_page_number_artifact (discarded)"
+      ],
+      [
+        "Figure 7 - Qualitative Comparison of Image Reconstruction (image)",
+        "Frozen CLIP"
+      ],
+      [
+        "Patch Size",
+        "UniLIP Image Reconstruction Equation (equation)"
+      ],
+      [
+        "ImgEdit Benchmark Performance Comparison (table)",
+        "OmniGen"
+      ],
+      [
+        "Document Layout Parsing Error",
+        "Numeric Character 3"
+      ],
+      [
+        "Discarded Content",
+        "Pagination"
+      ],
+      [
+        "Discarded Content Analysis",
+        "empty_discarded_segment_page9_marker (discarded)"
+      ],
+      [
+        "Ablation Study of Dual-Condition Architecture in UniLIP-1B (table)",
+        "Dual-Condition Architecture"
+      ],
+      [
+        "Document Processing Error",
+        "PDF Extraction"
+      ],
+      [
+        "SDXL",
+        "Table 4: Evaluation of text-to-image generation ability on GenEval and WISE benchmark (table)"
+      ],
+      [
+        "Self-Distillation Constraint",
+        "Squared Euclidean Norm"
+      ],
+      [
+        "OCR Pipeline",
+        "discarded_section_number_3 (discarded)"
+      ],
+      [
+        "Bounding Box",
+        "Discarded Content Analysis"
+      ],
+      [
+        "Emu3-Gen-8B",
+        "Table_13_WISE_Knowledge_Reasoning_Comparison (table)"
+      ],
+      [
+        "Chen Et Al.",
+        "ImgEdit Benchmark Performance Comparison (table)"
+      ],
+      [
+        "Image Reconstruction",
+        "UniLIP Framework"
+      ],
+      [
+        "Reconstruction and Understanding Performance Comparison of UniLIP vs. Frozen CLIP (table)",
+        "rFID"
+      ],
+      [
+        "Pink and Red Stop Signs Composite (image)",
+        "Red Stop Sign"
+      ],
+      [
+        "Feature-Space Regularization",
+        "Self-Distillation Constraint"
+      ],
+      [
+        "Live Performance",
+        "Singer Performance Sequence (image)"
+      ],
+      [
+        "Scholarly Communication",
+        "Tang et al., 2025"
+      ],
+      [
+        "Skateboard",
+        "Skateboarding Culture"
+      ],
+      [
+        "Self-Distillation Constraints",
+        "UniLIP Method"
+      ],
+      [
+        "Multimodal Understanding",
+        "UniLIP"
+      ],
+      [
+        "Learned Perceptual Image Patch Similarity",
+        "UniLIP Stage 2 Self-Distillation Loss (equation)"
+      ],
+      [
+        "Emu2",
+        "Figure 7"
+      ],
+      [
+        "UniLIP Framework",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Preprint. Under Review.",
+        "manuscript_status_header (discarded)"
+      ],
+      [
+        "PDF Extraction",
+        "discarded_page_number_artifact_17 (discarded)"
+      ],
+      [
+        "Car",
+        "Halloween-Themed Visual Narrative (image)"
+      ],
+      [
+        "FLUX.i-dev",
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)"
+      ],
+      [
+        "Inference Steps",
+        "Janus-Pro-1B"
+      ],
+      [
+        "Watermark Element",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Research Reproducibility",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Replace",
+        "UniLIP-3B"
+      ],
+      [
+        "Discarded Content",
+        "List Index"
+      ],
+      [
+        "Preprint. Under Review.",
+        "References Section"
+      ],
+      [
+        "Table 4: Evaluation of text-to-image generation ability on GenEval and WISE benchmark (table)",
+        "Tar"
+      ],
+      [
+        "Table_13_WISE_Knowledge_Reasoning_Comparison (table)",
+        "UniLIP-1B"
+      ],
+      [
+        "GenEval",
+        "Training Stage Ablation Study for UniLIP (table)"
+      ],
+      [
+        "SDXL",
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)"
+      ],
+      [
+        "Clear Blue Sky",
+        "Red Motorcycle"
+      ],
+      [
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)",
+        "TokenFlow-XL"
+      ],
+      [
+        "CLIP-Based Image Reconstruction",
+        "CLIP-based Reconstruction Performance Comparison (table)"
+      ],
+      [
+        "Interior Design Concept",
+        "Whimsical Imaginative Bunk Bed"
+      ],
+      [
+        "PDF Rendering",
+        "spurious_page_number_artifact (discarded)"
+      ],
+      [
+        "Reconstruction and Understanding Performance Comparison of UniLIP vs. Frozen CLIP (table)",
+        "Self-Distillation"
+      ],
+      [
+        "Latex",
+        "Stage 1 Reconstruction Loss (equation)"
+      ],
+      [
+        "FLUX.1-dev",
+        "Labs"
+      ],
+      [
+        "Composite Image",
+        "Third Artwork"
+      ],
+      [
+        "Bounding Box",
+        "discarded_page_number_artifact_17 (discarded)"
+      ],
+      [
+        "Page 16",
+        "discarded_page_number_artifact_17 (discarded)"
+      ],
+      [
+        "Discarded Content",
+        "Numeric Character 6"
+      ],
+      [
+        "AnyEdit",
+        "Yu Et Al."
+      ],
+      [
+        "Preprint. Under Review.",
+        "manuscript_status_disclaimer (discarded)"
+      ],
+      [
+        "Isolated Numeric Text",
+        "Page Number Artifact"
+      ],
+      [
+        "GenEval",
+        "UniLIP Encoder"
+      ],
+      [
+        "Query Embeddings",
+        "UniLIP"
+      ],
+      [
+        "Energy Drink",
+        "Fruit-Infused Energy Drink Collage (image)"
+      ],
+      [
+        "Table 4: Evaluation of text-to-image generation ability on GenEval and WISE benchmark (table)",
+        "UniLIP-1B"
+      ],
+      [
+        "CLIP Fine-Tuning",
+        "UniLIP Architecture"
+      ],
+      [
+        "Autumn Forest Panorama (image)",
+        "Figure 9"
+      ],
+      [
+        "ESEELINI",
+        "Fresh Fruit Garnish"
+      ],
+      [
+        "Tiger Cub",
+        "Tiger Cub Glass Cube Series (image)"
+      ],
+      [
+        "Generative Prompt",
+        "Image Caption"
+      ],
+      [
+        "Bounding Box Coordinates",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Table 5",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "ImgEdit",
+        "Multimodal Hidden States"
+      ],
+      [
+        "Chen et al.",
+        "Table 4: Evaluation of text-to-image generation ability on GenEval and WISE benchmark (table)"
+      ],
+      [
+        "Semantic Preservation",
+        "UniLIP Method"
+      ],
+      [
+        "Discarded Content",
+        "Section 3.2"
+      ],
+      [
+        "Dual-Condition Architecture",
+        "Stage 1 Reconstruction Loss (equation)"
+      ],
+      [
+        "Ablation Studies",
+        "Academic Preprint"
+      ],
+      [
+        "Empty Formatting Artifact on Page 10 (discarded)",
+        "Knowledge Extraction Pipeline"
+      ],
+      [
+        "Sana-1.6B",
+        "Xie et al."
+      ],
+      [
+        "Rushing River",
+        "Serene Landscape"
+      ],
+      [
+        "Bounding Box [490, 948, 508, 959]",
+        "Page 12"
+      ],
+      [
+        "Generative AI",
+        "page_number_13_marker (discarded)"
+      ],
+      [
+        "PSNR",
+        "Reconstruction and Understanding Performance Comparison of UniLIP vs. Frozen CLIP (table)"
+      ],
+      [
+        "Multimodal Large Language Model",
+        "UniLIP Image Reconstruction Equation (equation)"
+      ],
+      [
+        "Discarded Content",
+        "orphaned_citation_marker_14 (discarded)"
+      ],
+      [
+        "Automated Parsing Systems",
+        "Discarded Content"
+      ],
+      [
+        "Stage Two Composite Loss Function (equation)",
+        "Transformer Backbone"
+      ],
+      [
+        "Table 2",
+        "Tokenflow"
+      ],
+      [
+        "MetaQuery-XL",
+        "UniLIP"
+      ],
+      [
+        "Blue Sky Background",
+        "Singer Performance Sequence (image)"
+      ],
+      [
+        "Document Parsing Pipeline",
+        "Spatially Localized Segment"
+      ],
+      [
+        "Layout Finalization",
+        "discarded_page_number_indicator_19 (discarded)"
+      ],
+      [
+        "Dual-Condition Framework",
+        "orphaned_page_number_7 (discarded)"
+      ],
+      [
+        "Discarded Content",
+        "Vision-Language Models"
+      ],
+      [
+        "MiniGPT-4",
+        "Stage Two Composite Loss Function (equation)"
+      ],
+      [
+        "Halloween-Themed Visual Narrative (image)",
+        "Magic Wand"
+      ],
+      [
+        "OmniGen2",
+        "Wu Et Al."
+      ],
+      [
+        "Knowledge Retrieval Systems",
+        "preprint_status_note (discarded)"
+      ],
+      [
+        "Knowledge Retrieval System",
+        "Publication Status"
+      ],
+      [
+        "Understanding And Generation Models",
+        "UniLIP-1B"
+      ],
+      [
+        "Citation Number",
+        "discarded_citation_marker_12 (discarded)"
+      ],
+      [
+        "Autumnal Forest Scene",
+        "Recreational Vehicle"
+      ],
+      [
+        "Clear Blue Sky",
+        "Red Motorcycle on Concrete Surface (image)"
+      ],
+      [
+        "Image Editing Results",
+        "Preprint"
+      ],
+      [
+        "Rocky Terrain",
+        "Wolf"
+      ],
+      [
+        "Forward Reconstruction Mapping",
+        "UniLIP Image Reconstruction Equation (equation)"
+      ],
+      [
+        "AI2D",
+        "Reconstruction and Understanding Performance Comparison of UniLIP vs. Frozen CLIP (table)"
+      ],
+      [
+        "Input Image",
+        "UniLIP Image Reconstruction Equation (equation)"
+      ],
+      [
+        "Fine-Tuned CLIP Features",
+        "Self Distillation"
+      ],
+      [
+        "DiT Module",
+        "UniLIP Method"
+      ],
+      [
+        "Discarded Content",
+        "Section B.3"
+      ],
+      [
+        "Pan et al.",
+        "Table_13_WISE_Knowledge_Reasoning_Comparison (table)"
+      ],
+      [
+        "DiT",
+        "ImgEdit Benchmark Performance Comparison (table)"
+      ],
+      [
+        "Pixel Decoder",
+        "Upsampling"
+      ],
+      [
+        "MMVP",
+        "Table 11: Ablation of Distillation Loss Types and Weights in UniLIP (table)"
+      ],
+      [
+        "OpenUni-B",
+        "Table_13_WISE_Knowledge_Reasoning_Comparison (table)"
+      ],
+      [
+        "Distillation Loss",
+        "Subplot (a)"
+      ],
+      [
+        "Scholarly Impact Assessment",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Academic Preprint",
+        "Machine Learning Research"
+      ],
+      [
+        "Pixel Decoder",
+        "Stage 1 Reconstruction Loss (equation)"
+      ],
+      [
+        "Discarded Content",
+        "spurious_page_number_artifact (discarded)"
+      ],
+      [
+        "CLIP Features",
+        "Stage 1"
+      ],
+      [
+        "Self Distillation",
+        "UniLIP Reconstruction Training Diagram (image)"
+      ],
+      [
+        "AI2D",
+        "Ablation Study of Reconstruction Training Strategies in UniLIP (table)"
+      ],
+      [
+        "Image",
+        "Panel 1"
+      ],
+      [
+        "Numeric String '18'",
+        "discarded_page_number_artifact_18 (discarded)"
+      ],
+      [
+        "Knowledge Retrieval System",
+        "discarded_page_number_artifact_17 (discarded)"
+      ],
+      [
+        "Ablation Study",
+        "Table 7"
+      ],
+      [
+        "Academic Manuscript",
+        "Document Status"
+      ],
+      [
+        "Abstract Dark Backdrop",
+        "Image Panel Sequence"
+      ],
+      [
+        "Performance Benchmarks",
+        "manuscript_status_notice (discarded)"
+      ],
+      [
+        "Document",
+        "preprint_status_disclaimer_page_18 (discarded)"
+      ],
+      [
+        "OCR",
+        "Segmentation Error"
+      ],
+      [
+        "Subplot (b)",
+        "rFID"
+      ],
+      [
+        "Taoism",
+        "Taoist Emblems of Balance and Harmony (image)"
+      ],
+      [
+        "CLIP",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Resolution",
+        "Table 9: Inference latency (s) comparison (table)"
+      ],
+      [
+        "Halloween-Themed Visual Narrative (image)",
+        "Pumpkin Lantern"
+      ],
+      [
+        "Second Emblem",
+        "Taoist Emblems of Balance and Harmony (image)"
+      ],
+      [
+        "UniLIP Architecture",
+        "UniLIP-1B"
+      ],
+      [
+        "MLLM",
+        "Table 4: Evaluation of text-to-image generation ability on GenEval and WISE benchmark (table)"
+      ],
+      [
+        "Ablation Study of Dual-Condition Architecture in UniLIP-1B (table)",
+        "Table 7"
+      ],
+      [
+        "BLIP3-O-4B",
+        "Chen et al."
+      ],
+      [
+        "OpenUni-B",
+        "Wu et al."
+      ],
+      [
+        "Numeric Character 7",
+        "UniLIP"
+      ],
+      [
+        "Cake Imagery",
+        "image_1c14184142729d5ee09c7601acaf6d8b"
+      ],
+      [
+        "Colorful Cake With 'UniLIP'",
+        "Qualitative Results of Image Generation and Editing (image)"
+      ],
+      [
+        "Unilip",
+        "image_1c14184142729d5ee09c7601acaf6d8b"
+      ],
+      [
+        "Autumn Forest Panorama (image)",
+        "Recreational Vehicle"
+      ],
+      [
+        "arXiv",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Betker Et Al.",
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)"
+      ],
+      [
+        "Reconstruction and Understanding Performance Comparison of UniLIP vs. Frozen CLIP (table)",
+        "TextVQA"
+      ],
+      [
+        "Ablation Study of Reconstruction Training Strategies in UniLIP (table)",
+        "PSNR"
+      ],
+      [
+        "Metadata Note",
+        "Peer Reviewed Source"
+      ],
+      [
+        "African Savanna",
+        "Wildlife Composition (image)"
+      ],
+      [
+        "ImgEdit Benchmark Performance Comparison (table)",
+        "UniLIP-1B"
+      ],
+      [
+        "Composite Animal Image",
+        "Wildlife Composition (image)"
+      ],
+      [
+        "Change",
+        "Fifth Emblem"
+      ],
+      [
+        "VILA-U-7B",
+        "Wu et al."
+      ],
+      [
+        "Colorful Cake With 'UniLIP'",
+        "Image Generation"
+      ],
+      [
+        "Table_13_WISE_Knowledge_Reasoning_Comparison (table)",
+        "Wang et al."
+      ],
+      [
+        "Figure 7 - Qualitative Comparison of Image Reconstruction (image)",
+        "Meerkats"
+      ],
+      [
+        "Figure 7 - Qualitative Comparison of Image Reconstruction (image)",
+        "Qualitative Comparison"
+      ],
+      [
+        "MMVP",
+        "Subplot (b)"
+      ],
+      [
+        "Image Generation",
+        "Romantic Portrait Of A Couple Kissing"
+      ],
+      [
+        "Qu et al.",
+        "Table 4: Evaluation of text-to-image generation ability on GenEval and WISE benchmark (table)"
+      ],
+      [
+        "Dual-Condition Architecture for Image Editing (diagram)",
+        "Editing Instruction"
+      ],
+      [
+        "Preprint. Under Review.",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Manuscript Submission System",
+        "manuscript_status_notice (discarded)"
+      ],
+      [
+        "Light-Colored Long-Sleeve Shirt",
+        "Skateboarding Action Series (image)"
+      ],
+      [
+        "Bounding Box",
+        "Page 12"
+      ],
+      [
+        "Document Maturity",
+        "Knowledge Retrieval System"
+      ],
+      [
+        "Multi-Objective Optimization Criterion",
+        "Stage 1 Reconstruction Loss (equation)"
+      ],
+      [
+        "UniLIP",
+        "rFID"
+      ],
+      [
+        "Image Panel Sequence",
+        "Singer Performance Sequence (image)"
+      ],
+      [
+        "Chen Et Al.",
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)"
+      ],
+      [
+        "Content Extraction Process",
+        "Discarded Content"
+      ],
+      [
+        "Show-O",
+        "Stage Two Composite Loss Function (equation)"
+      ],
+      [
+        "Discarded Content",
+        "Editorial Markup"
+      ],
+      [
+        "Table 4: Evaluation of text-to-image generation ability on GenEval and WISE benchmark (table)",
+        "UniLIP-3B"
+      ],
+      [
+        "Page 4",
+        "orphaned_page_marker_5 (discarded)"
+      ],
+      [
+        "Table 4: Evaluation of text-to-image generation ability on GenEval and WISE benchmark (table)",
+        "Wang et al."
+      ],
+      [
+        "CLIP-Based Reconstruction Methods Comparison (scientific diagram)",
+        "Semantic Preservation"
+      ],
+      [
+        "DualViTok",
+        "Huang Et Al."
+      ],
+      [
+        "OpenUni-L",
+        "Table_13_WISE_Knowledge_Reasoning_Comparison (table)"
+      ],
+      [
+        "CLIP-Based Reconstruction Methods Comparison (scientific diagram)",
+        "UniLIP Method"
+      ],
+      [
+        "Spatially Localized Segment",
+        "empty_discarded_segment_page9_marker (discarded)"
+      ],
+      [
+        "Authorial Intent",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Image Composition",
+        "Shed in Blossom Garden (image)"
+      ],
+      [
+        "Light Brown Tabby Cat",
+        "Whimsical Feline Garden Series (illustrative digital art)"
+      ],
+      [
+        "Anthropomorphic Pineapple Drivers (image)",
+        "Red Object"
+      ],
+      [
+        "Structural Revision",
+        "discarded_page_number_or_label_6 (discarded)"
+      ],
+      [
+        "BAGEL",
+        "Table 4: Evaluation of text-to-image generation ability on GenEval and WISE benchmark (table)"
+      ],
+      [
+        "SDv1.5",
+        "Table_13_WISE_Knowledge_Reasoning_Comparison (table)"
+      ],
+      [
+        "Overfitting",
+        "Reconstruction"
+      ],
+      [
+        "Preprint. Under Review.",
+        "preprint_status_note (discarded)"
+      ],
+      [
+        "Preprint. Under Review.",
+        "Scholarly Work"
+      ],
+      [
+        "Composite Image",
+        "Yellow School Bus"
+      ],
+      [
+        "Discarded Content",
+        "Knowledge Extraction Pipeline"
+      ],
+      [
+        "Natural Lighting",
+        "Yellow School Buses Collage (image)"
+      ],
+      [
+        "ICEdit",
+        "Zhang Et Al."
+      ],
+      [
+        "Image Editing",
+        "UniLIP"
+      ],
+      [
+        "BLIP3-0-4B",
+        "Table 9: Inference latency (s) comparison (table)"
+      ],
+      [
+        "Ablation Study",
+        "Ablation Study of Dual-Condition Architecture in UniLIP-1B (table)"
+      ],
+      [
+        "ImgEdit Benchmark Performance Comparison (table)",
+        "Liu Et Al."
+      ],
+      [
+        "Outdoor Setting",
+        "Vehicle"
+      ],
+      [
+        "Figure 5",
+        "Image Editing"
+      ],
+      [
+        "Image Reconstruction",
+        "Man In Formal Attire"
+      ],
+      [
+        "Peer-Reviewed Contributions",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Camera-Ready Version",
+        "Preprint. Under Review."
+      ],
+      [
+        "Multimodal AI Research",
+        "arXiv"
+      ],
+      [
+        "Preprint Under Review",
+        "preprint_status_disclaimer_page_18 (discarded)"
+      ],
+      [
+        "Image Generation",
+        "Mountain Reflecting In A Lake"
+      ],
+      [
+        "Serene Atmosphere",
+        "Shed in Blossom Garden (image)"
+      ],
+      [
+        "Cake Imagery",
+        "Frozen Clip"
+      ],
+      [
+        "Qu Et Al.",
+        "Tokenflow"
+      ],
+      [
+        "Table 4: Evaluation of text-to-image generation ability on GenEval and WISE benchmark (table)",
+        "UniLIP"
+      ],
+      [
+        "Forensic Document Analysis",
+        "empty_positional_discarded_fragment_p15 (discarded)"
+      ],
+      [
+        "BAGEL",
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)"
+      ],
+      [
+        "Huang Et Al.",
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)"
+      ],
+      [
+        "Model Mechanics",
+        "UniLIP Architecture"
+      ],
+      [
+        "UniLIP",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Liu Et Al.",
+        "Step1X-Edit"
+      ],
+      [
+        "MME-P",
+        "Visual Understanding Performance Comparison (table)"
+      ],
+      [
+        "Document Parsing Pipeline",
+        "empty_discarded_segment_page9_marker (discarded)"
+      ],
+      [
+        "Discarded Content",
+        "left-margin layout artifact (discarded)"
+      ],
+      [
+        "Numeric Character 7",
+        "orphaned_page_number_7 (discarded)"
+      ],
+      [
+        "MMVP",
+        "Reconstruction and Understanding Performance Comparison of UniLIP vs. Frozen CLIP (table)"
+      ],
+      [
+        "Mountain Forest Cabin Landscape (image)",
+        "Serene Landscape"
+      ],
+      [
+        "ImgEdit",
+        "Stage Two Composite Loss Function (equation)"
+      ],
+      [
+        "Multimodal AI Research",
+        "UniLIP"
+      ],
+      [
+        "Ablation Study of Image Tokenizers for Reference and Target Images (table)",
+        "Section 4.3"
+      ],
+      [
+        "CLIP-Based Reconstruction Methods Comparison (scientific diagram)",
+        "Quantization Method"
+      ],
+      [
+        "Structured Data Pipeline",
+        "page_transition_artifact_8 (discarded)"
+      ],
+      [
+        "Live Performance",
+        "Male Singer"
+      ],
+      [
+        "CLIP Visual Encoder",
+        "Latent Representation"
+      ],
+      [
+        "Omnigen",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Mountain Forest Cabin Landscape (image)",
+        "Rushing River"
+      ],
+      [
+        "UniLIP Architecture",
+        "UniLIP-3B"
+      ],
+      [
+        "Text Tokenizer",
+        "Trainable Text Token"
+      ],
+      [
+        "Bounding Box",
+        "Page 17"
+      ],
+      [
+        "CLIP",
+        "UniLIP Framework"
+      ],
+      [
+        "Dynamic Action Shot",
+        "Skateboarder"
+      ],
+      [
+        "Image Editing",
+        "Qualitative Results of Image Generation and Editing (image)"
+      ],
+      [
+        "Training Strategies",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Formal Black Suit",
+        "Male Singer"
+      ],
+      [
+        "OCR Parsing Strategy",
+        "empty_positional_discarded_fragment_p15 (discarded)"
+      ],
+      [
+        "CLIP-Based Image Reconstruction",
+        "Emu2"
+      ],
+      [
+        "Projection Module",
+        "Stage 1 Reconstruction Loss (equation)"
+      ],
+      [
+        "GenEval",
+        "UniLIP"
+      ],
+      [
+        "Table 4: Evaluation of text-to-image generation ability on GenEval and WISE benchmark (table)",
+        "VILA-U"
+      ],
+      [
+        "Document Processing",
+        "discarded_page_number_artifact_18 (discarded)"
+      ],
+      [
+        "Open Access Repository",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Overfitting",
+        "Table 11: Ablation of Distillation Loss Types and Weights in UniLIP (table)"
+      ],
+      [
+        "Composite Image",
+        "Second Painting"
+      ],
+      [
+        "Mist Or Low-Hanging Clouds",
+        "Mountain Forest Cabin Landscape (image)"
+      ],
+      [
+        "Knowledge Retrieval",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Discarded Content",
+        "Document Reconstruction"
+      ],
+      [
+        "Male Singer",
+        "Singer Performance Sequence (image)"
+      ],
+      [
+        "Document Processing",
+        "Layout Parsing Pipeline"
+      ],
+      [
+        "Cultural Knowledge",
+        "UniLIP-3B"
+      ],
+      [
+        "Unified Architectures",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Fourth Emblem",
+        "Taoist Emblems of Balance and Harmony (image)"
+      ],
+      [
+        "Autumnal Forest Scene",
+        "Soft Diffused Lighting"
+      ],
+      [
+        "Ablation Study of Dual-Condition Architecture in UniLIP-1B (table)",
+        "WISE"
+      ],
+      [
+        "Connector",
+        "Dual-Condition Architecture for Image Editing (diagram)"
+      ],
+      [
+        "Discarded Content Analysis",
+        "Isolated Numeric Text"
+      ],
+      [
+        "Discarded Content",
+        "Main Narrative Flow"
+      ],
+      [
+        "Halloween-Themed Visual Narrative (image)",
+        "Young Witch"
+      ],
+      [
+        "Interior Design Concept",
+        "Shared Living Space"
+      ],
+      [
+        "Academic Preprint",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "InternVL3",
+        "Table 4: Evaluation of text-to-image generation ability on GenEval and WISE benchmark (table)"
+      ],
+      [
+        "Preprint. Under Review.",
+        "UniLIP Framework"
+      ],
+      [
+        "Layout Analysis",
+        "OCR Pipeline"
+      ],
+      [
+        "Yellow School Bus",
+        "Yellow School Buses Collage (image)"
+      ],
+      [
+        "Antelope",
+        "Composite Animal Image"
+      ],
+      [
+        "Self-Supervised Learning",
+        "UniLIP Image Reconstruction Equation (equation)"
+      ],
+      [
+        "Projected Feature Space",
+        "UniLIP Image Reconstruction Equation (equation)"
+      ],
+      [
+        "Dual-Condition Architecture for Image Editing (diagram)",
+        "Frozen Image Token"
+      ],
+      [
+        "Latex Format",
+        "UniLIP Image Reconstruction Equation (equation)"
+      ],
+      [
+        "Knowledge Retrieval System",
+        "preprint_status_notice_page20 (discarded)"
+      ],
+      [
+        "Multimodal Hidden States",
+        "Query Embedding"
+      ],
+      [
+        "Serene Nature Scene",
+        "Whimsical Feline Garden Series (illustrative digital art)"
+      ],
+      [
+        "UniLIP-3B",
+        "WISE Overall"
+      ],
+      [
+        "Figure 8",
+        "Text-To-Image Generation"
+      ],
+      [
+        "Space Knowledge",
+        "Table_13_WISE_Knowledge_Reasoning_Comparison (table)"
+      ],
+      [
+        "Halloween Theme",
+        "Halloween-Themed Visual Narrative (image)"
+      ],
+      [
+        "Bounding Box",
+        "Numeric Character 9"
+      ],
+      [
+        "Layout Refinement",
+        "discarded_preprint_notice (discarded)"
+      ],
+      [
+        "Cartoon Mountain Scene With Smiling Clouds",
+        "Image Generation"
+      ],
+      [
+        "Projection Layer",
+        "UniLIP Reconstruction Training Diagram (image)"
+      ],
+      [
+        "Bunk Bed Themed Room Designs (image collage)",
+        "Children's Room"
+      ],
+      [
+        "Cozy Rustic Bunk Bed",
+        "Interior Design Concept"
+      ],
+      [
+        "SANA",
+        "UniLIP"
+      ],
+      [
+        "Fruit-Infused Energy Drink Collage (image)",
+        "Green Smoothie"
+      ],
+      [
+        "Fresh Fruit Garnish",
+        "Strawberry Energy"
+      ],
+      [
+        "Halloween-Themed Visual Narrative (image)",
+        "Visual Style"
+      ],
+      [
+        "Page 9",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "FLUX.1-Dev",
+        "Labs"
+      ],
+      [
+        "WISE Benchmark",
+        "World Knowledge Reasoning"
+      ],
+      [
+        "Harmon-1.5B",
+        "Table_13_WISE_Knowledge_Reasoning_Comparison (table)"
+      ],
+      [
+        "Revision History",
+        "discarded_page_number_indicator_19 (discarded)"
+      ],
+      [
+        "Figure 6",
+        "rFID"
+      ],
+      [
+        "Latent Representation",
+        "Projection Function"
+      ],
+      [
+        "Content Curation",
+        "Discarded Content Analysis"
+      ],
+      [
+        "Autumn Forest Panorama (image)",
+        "Soft Diffused Lighting"
+      ],
+      [
+        "Non-Peer-Reviewed Contributions",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "BLIP3-0-4B",
+        "UniLIP-1B"
+      ],
+      [
+        "MM-Vet",
+        "Visual Understanding Performance Comparison (table)"
+      ],
+      [
+        "Li et al.",
+        "Playground-V2.5"
+      ],
+      [
+        "Learned Perceptual Image Patch Similarity Loss",
+        "Stage 1 Reconstruction Loss (equation)"
+      ],
+      [
+        "Generative-Only Models",
+        "Unified Models"
+      ],
+      [
+        "Stage 1",
+        "UniLIP"
+      ],
+      [
+        "Table 9: Inference latency (s) comparison (table)",
+        "UniLIP-1B"
+      ],
+      [
+        "Discarded Content",
+        "Revision Process"
+      ],
+      [
+        "Harmon",
+        "Wu et al."
+      ],
+      [
+        "Discarded Content",
+        "Page 21"
+      ],
+      [
+        "Page 21",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Skateboarder",
+        "White Sneakers"
+      ],
+      [
+        "Harmon-1.5B",
+        "Wu et al."
+      ],
+      [
+        "Evergreen Forest",
+        "Mountain Forest Cabin Landscape (image)"
+      ],
+      [
+        "Generative Flexibility",
+        "Reconstruction"
+      ],
+      [
+        "Skateboard",
+        "Skateboarding Action Series (image)"
+      ],
+      [
+        "Ablation Study of Reconstruction Training Strategies in UniLIP (table)",
+        "CLIP"
+      ],
+      [
+        "Instructblip",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Autoencoding Theory",
+        "UniLIP Image Reconstruction Equation (equation)"
+      ],
+      [
+        "DC-AE",
+        "Image Reconstruction"
+      ],
+      [
+        "Ablation Study of Image Tokenizers for Reference and Target Images (table)",
+        "CLIP Encoder"
+      ],
+      [
+        "Image Editing",
+        "UniLIP Model"
+      ],
+      [
+        "Fourth Piece",
+        "Modern Art Movements"
+      ],
+      [
+        "Dual-Condition Architecture for Image Editing (diagram)",
+        "Multi-Modal Hidden States"
+      ],
+      [
+        "Qualitative Evaluations",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Content Extraction Process",
+        "Empty_discarded_annotation_marker_page_21 (discarded)"
+      ],
+      [
+        "arXiv",
+        "preprint_status_notification (discarded)"
+      ],
+      [
+        "Hyperparameter Lambda",
+        "UniLIP Stage 2 Self-Distillation Loss (equation)"
+      ],
+      [
+        "Deterministic Reconstruction",
+        "Stage 1"
+      ],
+      [
+        "Image Tokenizer Ablation Study",
+        "Table 8"
+      ],
+      [
+        "Pixel Decoder",
+        "Reconstructed Image"
+      ],
+      [
+        "Main Narrative Flow",
+        "discarded_page_number_artifact_18 (discarded)"
+      ],
+      [
+        "Table 11: Ablation of Distillation Loss Types and Weights in UniLIP (table)",
+        "rFID"
+      ],
+      [
+        "CLIP-based Reconstruction Performance Comparison (table)",
+        "Downsampling Ratio"
+      ],
+      [
+        "Discarded Content",
+        "UniLIP"
+      ],
+      [
+        "Two-Stage Training Methodology",
+        "UniLIP Framework"
+      ],
+      [
+        "Ablation Study of Dual-Condition Architecture in UniLIP-1B (table)",
+        "Multimodal Hidden States"
+      ],
+      [
+        "L1",
+        "Table 11: Ablation of Distillation Loss Types and Weights in UniLIP (table)"
+      ],
+      [
+        "Qwen2.5-VL",
+        "Visual Understanding Performance Comparison (table)"
+      ],
+      [
+        "Limitations Of LLMs",
+        "discarded_page_number_artifact_17 (discarded)"
+      ],
+      [
+        "Cultural",
+        "GenEval"
+      ],
+      [
+        "Tiger Cub Glass Cube Series (image)",
+        "Visual Narrative"
+      ],
+      [
+        "Document Structure Analysis",
+        "left-margin layout artifact (discarded)"
+      ],
+      [
+        "Rocky Terrain",
+        "Wildlife Composition (image)"
+      ],
+      [
+        "AnyEdit",
+        "ImgEdit Benchmark Performance Comparison (table)"
+      ],
+      [
+        "Tar",
+        "Visual Understanding Performance Comparison (table)"
+      ],
+      [
+        "Discarded Content",
+        "Document Flow"
+      ],
+      [
+        "Discarded Content",
+        "Revision History"
+      ],
+      [
+        "Discarded Content",
+        "Document Layout Parsing Error"
+      ],
+      [
+        "SD3-Medium",
+        "Two Obj."
+      ],
+      [
+        "Dual-Condition Architecture for Image Editing (diagram)",
+        "Query Embeddings"
+      ],
+      [
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)",
+        "UniLIP-3B"
+      ],
+      [
+        "Black Bear",
+        "Witch's Magic Wand"
+      ],
+      [
+        "Wet Pavement",
+        "Yellow School Buses Collage (image)"
+      ],
+      [
+        "Han et al.",
+        "Visual Understanding Performance Comparison (table)"
+      ],
+      [
+        "UniLIP",
+        "orphaned_page_number_9 (discarded)"
+      ],
+      [
+        "Peer Reviewed Source",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Add",
+        "UniLIP-3B"
+      ],
+      [
+        "Discarded Content",
+        "Introduction Section"
+      ],
+      [
+        "Show-o2",
+        "Xie et al."
+      ],
+      [
+        "Male Singer",
+        "White Shirt"
+      ],
+      [
+        "Autumnal Forest Scene",
+        "Fallen Leaves"
+      ],
+      [
+        "Children's Room",
+        "Interior Design Concept"
+      ],
+      [
+        "Layout Segmentation Accuracy",
+        "left-margin layout artifact (discarded)"
+      ],
+      [
+        "TokLIP",
+        "Visual Understanding Performance Comparison (table)"
+      ],
+      [
+        "The Use of Large Language Models",
+        "preprint_status_disclaimer (discarded)"
+      ],
+      [
+        "Color Attri.",
+        "UniLIP-3B"
+      ],
+      [
+        "Bunk Bed",
+        "Whimsical Imaginative Bunk Bed"
+      ],
+      [
+        "Comparative Analysis Of Frozen Clip Vs. Unilip",
+        "Unilip"
+      ],
+      [
+        "ImgEdit Benchmark Performance Comparison (table)",
+        "Yu Et Al."
+      ],
+      [
+        "Loss Function",
+        "Stage Two Composite Loss Function (equation)"
+      ],
+      [
+        "Five Abstract Paintings (image)",
+        "Second Painting"
+      ],
+      [
+        "Discarded Content",
+        "Document Formatting"
+      ],
+      [
+        "Biology Knowledge",
+        "UniLIP-3B"
+      ],
+      [
+        "Discarded Content",
+        "OCR"
+      ],
+      [
+        "Learned Perceptual Image Patch Similarity",
+        "Stage Two Composite Loss Function (equation)"
+      ],
+      [
+        "Harmon-1.5B",
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)"
+      ],
+      [
+        "BLIP3-o-8B",
+        "Table 4: Evaluation of text-to-image generation ability on GenEval and WISE benchmark (table)"
+      ],
+      [
+        "Color Attri.",
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)"
+      ],
+      [
+        "Editorial Decision",
+        "preprint_status_disclaimer_page_18 (discarded)"
+      ],
+      [
+        "Dragon-to-Cat Visual Comparison (image)",
+        "UniLIP"
+      ],
+      [
+        "ImgEdit Benchmark Performance Comparison (table)",
+        "Janus-4o"
+      ],
+      [
+        "Visual Understanding Performance Comparison (table)",
+        "Xie et al."
+      ],
+      [
+        "Image Tokenizer Ablation Study",
+        "UniLIP Framework"
+      ],
+      [
+        "OCR Extraction",
+        "discarded_instruction_fragment_page19 (discarded)"
+      ],
+      [
+        "Ablation Study",
+        "orphaned_page_number_9 (discarded)"
+      ],
+      [
+        "Chemistry Knowledge",
+        "UniLIP-1B"
+      ],
+      [
+        "Projection Function",
+        "UniLIP Image Reconstruction Equation (equation)"
+      ],
+      [
+        "CLIP Visual Encoder",
+        "Patch Size"
+      ],
+      [
+        "Composite Image",
+        "Yellow School Buses Collage (image)"
+      ],
+      [
+        "Page 9",
+        "Watermark Element"
+      ],
+      [
+        "Physics Knowledge",
+        "UniLIP-3B"
+      ],
+      [
+        "Contemporary Art Movements",
+        "Five Abstract Paintings (image)"
+      ],
+      [
+        "Qualitative Results of Image Generation and Editing (image)",
+        "Romantic Portrait Of A Couple Kissing"
+      ],
+      [
+        "Interior Design Concept",
+        "Traditional Wooden Bunk Bed"
+      ],
+      [
+        "Image",
+        "Panel 4"
+      ],
+      [
+        "MME-P",
+        "UniLIP-3B"
+      ],
+      [
+        "CLIP Encoder",
+        "Decorated Cake"
+      ],
+      [
+        "Microphone",
+        "Singer Performance Sequence (image)"
+      ],
+      [
+        "Bounding Box Coordinates",
+        "preprint_status_disclaimer_page_18 (discarded)"
+      ],
+      [
+        "Pineapple",
+        "Visual Analysis"
+      ],
+      [
+        "References",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Scientific Detail Extraction",
+        "empty_positional_discarded_fragment_p15 (discarded)"
+      ],
+      [
+        "Pagination",
+        "discarded_page_number_2 (discarded)"
+      ],
+      [
+        "Discarded Content",
+        "Document Structure Analysis"
+      ],
+      [
+        "Reconstruction Training Loss and Performance Curves (scientific figure)",
+        "Training Step"
+      ],
+      [
+        "Bounding Box",
+        "discarded_section_number_3 (discarded)"
+      ],
+      [
+        "Discarded Content",
+        "Document Processing"
+      ],
+      [
+        "Bounding Box Coordinates",
+        "Preprint. Under Review."
+      ],
+      [
+        "Table 4: Evaluation of text-to-image generation ability on GenEval and WISE benchmark (table)",
+        "TokenFlow-XL"
+      ],
+      [
+        "Create Logo Design",
+        "Qualitative Results of Image Generation and Editing (image)"
+      ],
+      [
+        "Reproducibility Statement",
+        "preprint_status_note (discarded)"
+      ],
+      [
+        "Autumn Forest Panorama (image)",
+        "Fallen Leaves"
+      ],
+      [
+        "BLIP3-o-8B",
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)"
+      ],
+      [
+        "Image Generation",
+        "Ornate Ring With Gemstones"
+      ],
+      [
+        "Table 9: Inference latency (s) comparison (table)",
+        "UniLIP Architecture"
+      ],
+      [
+        "LaTeX-Generated Manuscript",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Comparative Analysis Of Frozen Clip Vs. Unilip",
+        "image_1c14184142729d5ee09c7601acaf6d8b"
+      ],
+      [
+        "Gen. Only Models",
+        "Table_13_WISE_Knowledge_Reasoning_Comparison (table)"
+      ],
+      [
+        "Tong et al.",
+        "Visual Understanding Performance Comparison (table)"
+      ],
+      [
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)",
+        "Wang Et Al."
+      ],
+      [
+        "Han et al.",
+        "Tar"
+      ],
+      [
+        "Create Logo Design",
+        "Image Generation"
+      ],
+      [
+        "Page 6",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Multimodal Understanding",
+        "Two Stage"
+      ],
+      [
+        "Discarded Content",
+        "Empty_discarded_annotation_marker_page_21 (discarded)"
+      ],
+      [
+        "Mmbench",
+        "Multimodal Learning"
+      ],
+      [
+        "Bounding Box Coordinates",
+        "Discarded Content"
+      ],
+      [
+        "MSE",
+        "Reconstruction"
+      ],
+      [
+        "Discarded Content",
+        "Knowledge Retrieval System"
+      ],
+      [
+        "Dark Green T-Shirt",
+        "Skateboarding Action Series (image)"
+      ],
+      [
+        "Spirituality",
+        "Taoist Emblems of Balance and Harmony (image)"
+      ],
+      [
+        "Bounding Box Coordinates",
+        "Metadata Note"
+      ],
+      [
+        "BLIP3-o",
+        "Overall Score"
+      ],
+      [
+        "Academic Preprint",
+        "Peer Review"
+      ],
+      [
+        "Fine-Tuned CLIP Features",
+        "UniLIP Reconstruction Training Diagram (image)"
+      ],
+      [
+        "Image Generation",
+        "Sleeping Cat Under A Sunhat"
+      ],
+      [
+        "Beverage Presentation",
+        "Fruit-Infused Energy Drink Collage (image)"
+      ],
+      [
+        "Adversarial Training",
+        "Reconstruction Training Loss and Performance Curves (scientific figure)"
+      ],
+      [
+        "Fifth Emblem",
+        "Taoist Emblems of Balance and Harmony (image)"
+      ],
+      [
+        "BLIP3-o-4B",
+        "Chen et al."
+      ],
+      [
+        "TextVQA",
+        "UniLIP"
+      ],
+      [
+        "Image Generation",
+        "UniLIP"
+      ],
+      [
+        "Singer Performance Sequence (image)",
+        "White Shirt"
+      ],
+      [
+        "MME-P",
+        "UniLIP"
+      ],
+      [
+        "Autumn Forest Panorama (image)",
+        "Image Panorama"
+      ],
+      [
+        "Table 4",
+        "Table 4: Evaluation of text-to-image generation ability on GenEval and WISE benchmark (table)"
+      ],
+      [
+        "Ge et al.",
+        "SEED-X"
+      ],
+      [
+        "Sana",
+        "UniLIP"
+      ],
+      [
+        "Page 13",
+        "orphaned_citation_marker_14 (discarded)"
+      ],
+      [
+        "Reconstruction Training Loss and Performance Curves (scientific figure)",
+        "Subplot (a)"
+      ],
+      [
+        "UniLIP-1B",
+        "UniLIP-3B"
+      ],
+      [
+        "Knowledge Retrieval",
+        "preprint_status_notification (discarded)"
+      ],
+      [
+        "Stage 1",
+        "UniLIP Reconstruction Training Diagram (image)"
+      ],
+      [
+        "Self-Distillation Objective",
+        "Stage 1 Reconstruction Loss (equation)"
+      ],
+      [
+        "Page 0",
+        "left-margin layout artifact (discarded)"
+      ],
+      [
+        "Ornate Ring With Gemstones",
+        "Qualitative Results of Image Generation and Editing (image)"
+      ],
+      [
+        "SSIM",
+        "Table 11: Ablation of Distillation Loss Types and Weights in UniLIP (table)"
+      ],
+      [
+        "Bbox Coordinates",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Ablation Study of Image Tokenizers for Reference and Target Images (table)",
+        "Image Tokenizer Ablation Study"
+      ],
+      [
+        "Editing Performance",
+        "Model Size"
+      ],
+      [
+        "OmniGen",
+        "Xiao Et Al."
+      ],
+      [
+        "Discarded Content",
+        "Under Review"
+      ],
+      [
+        "Fruit-Infused Energy Drink Collage (image)",
+        "Strawberry Energy"
+      ],
+      [
+        "Preprint. Under Review.",
+        "discarded_preprint_notice (discarded)"
+      ],
+      [
+        "Hyperparameter Lambda",
+        "Self-Distillation Constraint"
+      ],
+      [
+        "CLIP-Based Reconstruction Methods Comparison (scientific diagram)",
+        "Pixel Decoder"
+      ],
+      [
+        "Discarded Content Analysis",
+        "orphaned_page_number_7 (discarded)"
+      ],
+      [
+        "Discarded Content",
+        "Numeric String '18'"
+      ],
+      [
+        "Content Presentation",
+        "Discarded Content Analysis"
+      ],
+      [
+        "CLIP-based Reconstruction Performance Comparison (table)",
+        "rFID"
+      ],
+      [
+        "Discarded Content Analysis",
+        "Knowledge Retrieval System"
+      ],
+      [
+        "Feature-Space Regularization",
+        "UniLIP Stage 2 Self-Distillation Loss (equation)"
+      ],
+      [
+        "Multimodal Understanding",
+        "Reconstruction and Understanding Performance Comparison of UniLIP vs. Frozen CLIP (table)"
+      ],
+      [
+        "Table 3",
+        "Visual Understanding Performance Comparison (table)"
+      ],
+      [
+        "SEED",
+        "Visual Understanding Performance Comparison (table)"
+      ],
+      [
+        "Table 11: Ablation of Distillation Loss Types and Weights in UniLIP (table)",
+        "Understanding"
+      ],
+      [
+        "Research Paper",
+        "UniLIP"
+      ],
+      [
+        "Frozen Clip",
+        "Geological Cross-Sections"
+      ],
+      [
+        "Lightweight Decoder",
+        "UniLIP"
+      ],
+      [
+        "Citation Integrity",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Discarded Content",
+        "Preprint Under Review"
+      ],
+      [
+        "Discarded Content",
+        "Section 3.1"
+      ],
+      [
+        "Knowledge Retrieval System",
+        "discarded_section_number_3 (discarded)"
+      ],
+      [
+        "Discarded Content",
+        "Page 20"
+      ],
+      [
+        "Page 5",
+        "discarded_page_number_or_label_6 (discarded)"
+      ],
+      [
+        "Metadata Reconstruction",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Mathematical Equation",
+        "UniLIP Image Reconstruction Equation (equation)"
+      ],
+      [
+        "Reconstruction Training Strategies",
+        "Table 6"
+      ],
+      [
+        "PixArt-α",
+        "Table_13_WISE_Knowledge_Reasoning_Comparison (table)"
+      ],
+      [
+        "Preprint",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Qualitative Results of Image Generation and Editing (image)",
+        "Shed In Natural Setting"
+      ],
+      [
+        "Emu3-Chat",
+        "Visual Understanding Performance Comparison (table)"
+      ],
+      [
+        "Discarded Content",
+        "Generative Ai"
+      ],
+      [
+        "Transformation Rules",
+        "discarded_instruction_fragment_page19 (discarded)"
+      ],
+      [
+        "Discarded Content",
+        "Page 13"
+      ],
+      [
+        "Numeric String '18'",
+        "Page Index"
+      ],
+      [
+        "Reference List",
+        "page_number_13_marker (discarded)"
+      ],
+      [
+        "Bounding Box",
+        "Isolated Numeric Text"
+      ],
+      [
+        "Image",
+        "Panel 3"
+      ],
+      [
+        "PSNR",
+        "Reconstruction Quality"
+      ],
+      [
+        "Composite Image",
+        "Five Abstract Paintings (image)"
+      ],
+      [
+        "Discarded Content Analysis",
+        "Under Review"
+      ],
+      [
+        "Comparative Analysis Of Frozen Clip Vs. Unilip",
+        "Frozen Clip"
+      ],
+      [
+        "Ablation Study Markers",
+        "Discarded Content"
+      ],
+      [
+        "Scholarly Communication",
+        "manuscript_status_watermark (discarded)"
+      ],
+      [
+        "Discarded Content",
+        "Document"
+      ],
+      [
+        "Dual-Condition Architecture",
+        "UniLIP Framework"
+      ],
+      [
+        "Antelope",
+        "Wildlife Composition (image)"
+      ],
+      [
+        "Esser Et Al.",
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)"
+      ],
+      [
+        "Preprint. Under Review.",
+        "preprint_status_disclaimer (discarded)"
+      ],
+      [
+        "AnyEdit",
+        "ImgEdit Benchmark"
+      ],
+      [
+        "Stage 1 Reconstruction Loss (equation)",
+        "Vision-Language Modeling"
+      ],
+      [
+        "Guidance",
+        "Sixth Emblem"
+      ],
+      [
+        "UniLIP Encoder",
+        "VAE Encoder"
+      ],
+      [
+        "Chameleon",
+        "Team"
+      ],
+      [
+        "Document Structure Analysis",
+        "Introduction Section"
+      ],
+      [
+        "Dual-Condition Framework",
+        "Table 4: Evaluation of text-to-image generation ability on GenEval and WISE benchmark (table)"
+      ],
+      [
+        "ImgEdit Benchmark Performance Comparison (table)",
+        "OmniGen2"
+      ],
+      [
+        "Discarded Content Analysis",
+        "Preprint Under Review"
+      ],
+      [
+        "Emu2",
+        "Table 11: Ablation of Distillation Loss Types and Weights in UniLIP (table)"
+      ],
+      [
+        "Bounding Box",
+        "Numeric Character 3"
+      ],
+      [
+        "Fantastical Lion-Like Creature",
+        "Wildlife Composition (image)"
+      ],
+      [
+        "Preprint",
+        "manuscript_status_watermark (discarded)"
+      ],
+      [
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)",
+        "UniLIP Series"
+      ],
+      [
+        "Scholarly Work",
+        "Vision-Language Models"
+      ],
+      [
+        "Discarded Content",
+        "Parsing Error"
+      ],
+      [
+        "Sixth Emblem",
+        "Taoist Emblems of Balance and Harmony (image)"
+      ],
+      [
+        "Preprint Under Review",
+        "Scholarly Impact Assessment"
+      ],
+      [
+        "Numeric String '13'",
+        "Pagination Marker"
+      ],
+      [
+        "Figure 6",
+        "MMVP"
+      ],
+      [
+        "CLIP-based Reconstruction Performance Comparison (table)",
+        "Image Reconstruction"
+      ],
+      [
+        "SDXL",
+        "Table_13_WISE_Knowledge_Reasoning_Comparison (table)"
+      ],
+      [
+        "MetaQuery-B",
+        "Visual Understanding Performance Comparison (table)"
+      ],
+      [
+        "Dual-Condition Design",
+        "manuscript_status_watermark (discarded)"
+      ],
+      [
+        "Bounding Box [174, 34, 328, 46]",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Reconstruction Quality",
+        "UniLIP Method"
+      ],
+      [
+        "Document Reconstruction",
+        "empty_layout_artifact_on_page_14 (discarded)"
+      ],
+      [
+        "Academic Preprint Repository",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Page 12",
+        "page_number_13_marker (discarded)"
+      ],
+      [
+        "Skateboarder",
+        "Skateboarding Culture"
+      ],
+      [
+        "Ablation Study of Image Tokenizers for Reference and Target Images (table)",
+        "UniLIP Encoder"
+      ],
+      [
+        "PSNR",
+        "Table 11: Ablation of Distillation Loss Types and Weights in UniLIP (table)"
+      ],
+      [
+        "Panel 4",
+        "Young Witch"
+      ],
+      [
+        "ImgEdit Benchmark Performance Comparison (table)",
+        "Xiao Et Al."
+      ],
+      [
+        "Knowledge Retrieval System",
+        "orphaned_page_marker_5 (discarded)"
+      ],
+      [
+        "AnyEdit",
+        "UniLIP"
+      ],
+      [
+        "Data Integrity Review",
+        "Discarded_Metadata_Slot_Page20 (discarded)"
+      ],
+      [
+        "Typographical Remnant",
+        "page_transition_artifact_8 (discarded)"
+      ],
+      [
+        "Content Fragment",
+        "Forensic Document Analysis"
+      ],
+      [
+        "FLUX.1-dev",
+        "Table 4: Evaluation of text-to-image generation ability on GenEval and WISE benchmark (table)"
+      ],
+      [
+        "Peer-Reviewed Contributions",
+        "Preprint. Under Review."
+      ],
+      [
+        "Image Editing",
+        "Shed In Natural Setting"
+      ],
+      [
+        "Stage 1 Reconstruction Loss (equation)",
+        "UniLIP Framework"
+      ],
+      [
+        "Halloween-Themed Visual Narrative (image)",
+        "Image"
+      ],
+      [
+        "Authorial Intent",
+        "Discarded Content"
+      ],
+      [
+        "ArXiv Preprints",
+        "Preprint. Under Review."
+      ],
+      [
+        "African Savanna",
+        "Antelope"
+      ],
+      [
+        "Multimodal Large Language Models",
+        "Visual Understanding Performance Comparison (table)"
+      ],
+      [
+        "ImgEdit Benchmark",
+        "Janus-4o"
+      ],
+      [
+        "Page Number Artifact",
+        "discarded_page_number_artifact_17 (discarded)"
+      ],
+      [
+        "Document Processing Error",
+        "Post-Processing Error"
+      ],
+      [
+        "Discarded Content",
+        "Metadata Reconstruction"
+      ],
+      [
+        "AI2D",
+        "Table 11: Ablation of Distillation Loss Types and Weights in UniLIP (table)"
+      ],
+      [
+        "ArXiv Preprints",
+        "Reproducibility Statement"
+      ],
+      [
+        "Fluffy Orange Tabby Cat",
+        "Straw Hat"
+      ],
+      [
+        "VILA-U",
+        "Visual Understanding Performance Comparison (table)"
+      ],
+      [
+        "Huang et al.",
+        "ILLUME+"
+      ],
+      [
+        "CLIP Visual Encoder",
+        "Feature Dimension"
+      ],
+      [
+        "Knowledge Retrieval",
+        "discarded_preprint_notice (discarded)"
+      ],
+      [
+        "Discarded Content",
+        "PDF Generation"
+      ],
+      [
+        "Discarded Content Analysis",
+        "manuscript_status_notice (discarded)"
+      ],
+      [
+        "CLIP",
+        "Multimodal AI Research"
+      ],
+      [
+        "Figure 6",
+        "Subplot (b)"
+      ],
+      [
+        "UniLIP",
+        "Visual Comparison"
+      ],
+      [
+        "Content Extraction System",
+        "Structured Data Pipeline"
+      ],
+      [
+        "CLIP-based Reconstruction Performance Comparison (table)",
+        "Wu Et Al."
+      ],
+      [
+        "Discarded Content Analysis",
+        "preprint_status_notice_page20 (discarded)"
+      ],
+      [
+        "Ablation Study of Image Tokenizers for Reference and Target Images (table)",
+        "ImgEdit"
+      ],
+      [
+        "Analysis",
+        "preprint_status_notification (discarded)"
+      ],
+      [
+        "Ablation Study",
+        "Table 10"
+      ],
+      [
+        "Pixel-Wise Loss",
+        "UniLIP Image Reconstruction Equation (equation)"
+      ],
+      [
+        "Equation",
+        "UniLIP Framework"
+      ],
+      [
+        "Document Provenance",
+        "manuscript_status_header (discarded)"
+      ],
+      [
+        "Stage Two Composite Loss Function (equation)",
+        "Transfusion"
+      ],
+      [
+        "Document Processing",
+        "discarded_instruction_fragment_page19 (discarded)"
+      ],
+      [
+        "Chen et al.",
+        "Table_13_WISE_Knowledge_Reasoning_Comparison (table)"
+      ],
+      [
+        "OCR Pipeline",
+        "discarded_page_number_2 (discarded)"
+      ],
+      [
+        "Omnigen",
+        "Preprint. Under Review."
+      ],
+      [
+        "Composite Image",
+        "First Painting"
+      ],
+      [
+        "Understanding And Generation Models",
+        "Visual Understanding Performance Comparison (table)"
+      ],
+      [
+        "Original Image",
+        "image_1c14184142729d5ee09c7601acaf6d8b"
+      ],
+      [
+        "Image Panel Sequence",
+        "Live Performance"
+      ],
+      [
+        "Discarded Content Analysis",
+        "Metadata Reconstruction"
+      ],
+      [
+        "Hyperparameter",
+        "Stage Two Composite Loss Function (equation)"
+      ],
+      [
+        "OCR",
+        "left-margin layout artifact (discarded)"
+      ],
+      [
+        "Reconstruction",
+        "UniLIP Model"
+      ],
+      [
+        "Figure 6",
+        "Reconstruction Loss"
+      ],
+      [
+        "Image Generation",
+        "UniLIP Model"
+      ],
+      [
+        "Deng et al.",
+        "Table 4: Evaluation of text-to-image generation ability on GenEval and WISE benchmark (table)"
+      ],
+      [
+        "DC-AE",
+        "Figure 7"
+      ],
+      [
+        "Composite Image",
+        "Fourth Piece"
+      ],
+      [
+        "BAGEL",
+        "Deng Et Al."
+      ],
+      [
+        "Concrete Surface",
+        "Skateboarding Action Series (image)"
+      ],
+      [
+        "UltraEdit",
+        "Zhao Et Al."
+      ],
+      [
+        "Composite Loss Function",
+        "Self-Distillation Constraint"
+      ],
+      [
+        "MetaQuery-XL",
+        "Table 4: Evaluation of text-to-image generation ability on GenEval and WISE benchmark (table)"
+      ],
+      [
+        "Digital Clock Display",
+        "Figure 7 - Qualitative Comparison of Image Reconstruction (image)"
+      ],
+      [
+        "Dual-Condition Architecture",
+        "spurious_page_number_artifact (discarded)"
+      ],
+      [
+        "Labs",
+        "Table 4: Evaluation of text-to-image generation ability on GenEval and WISE benchmark (table)"
+      ],
+      [
+        "First Painting",
+        "Jackson Pollock"
+      ],
+      [
+        "Section 3.2",
+        "empty_citation_marker_discarded (discarded)"
+      ],
+      [
+        "UniLIP",
+        "Vision-Language Model"
+      ],
+      [
+        "Page 11",
+        "discarded_citation_marker_12 (discarded)"
+      ],
+      [
+        "Knowledge Retrieval",
+        "Preprint. Under Review."
+      ],
+      [
+        "Dual-Condition Generation",
+        "rFID Scores"
+      ],
+      [
+        "Ablation Studies",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Interior Design Concept",
+        "Minimalist Modern Bunk Bed"
+      ],
+      [
+        "MetaQuery-B",
+        "UniLIP-1B"
+      ],
+      [
+        "Preprint. Under Review.",
+        "Publication Status"
+      ],
+      [
+        "Discarded Content Analysis",
+        "Version Control"
+      ],
+      [
+        "Formal Black Suit",
+        "Singer Performance Sequence (image)"
+      ],
+      [
+        "A100 GPU",
+        "Table 9: Inference latency (s) comparison (table)"
+      ],
+      [
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)",
+        "Wu Et Al."
+      ],
+      [
+        "Section 3.2",
+        "orphaned_page_marker_5 (discarded)"
+      ],
+      [
+        "Page 12",
+        "preprint_status_notification (discarded)"
+      ],
+      [
+        "PDF Parsing Workflow",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Geological Cross-Sections",
+        "image_1c14184142729d5ee09c7601acaf6d8b"
+      ],
+      [
+        "UniLIP Framework",
+        "WISE"
+      ],
+      [
+        "Position",
+        "Tar"
+      ],
+      [
+        "Frozen Clip",
+        "image_1c14184142729d5ee09c7601acaf6d8b"
+      ],
+      [
+        "Academic Preprint",
+        "Preprint. Under Review."
+      ],
+      [
+        "Page 2",
+        "discarded_section_number_3 (discarded)"
+      ],
+      [
+        "CLIP Visual Encoder",
+        "Two-Stage Training Process"
+      ],
+      [
+        "Elephant Surrounded By Yellow Flowers",
+        "Qualitative Results of Image Generation and Editing (image)"
+      ],
+      [
+        "SEED-X-13B",
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)"
+      ],
+      [
+        "Figure 7",
+        "UniLIP"
+      ],
+      [
+        "MetaQuery-XL",
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)"
+      ],
+      [
+        "Figure 7",
+        "Figure 7 - Qualitative Comparison of Image Reconstruction (image)"
+      ],
+      [
+        "Labs",
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)"
+      ],
+      [
+        "Golden-Orange Cat",
+        "Whimsical Feline Garden Series (illustrative digital art)"
+      ],
+      [
+        "Blossom Trees",
+        "Shed"
+      ],
+      [
+        "Inference Latency",
+        "UniLIP-3B"
+      ],
+      [
+        "Bunk Bed Themed Room Designs (image collage)",
+        "Whimsical Imaginative Bunk Bed"
+      ],
+      [
+        "Halloween-Themed Visual Narrative (image)",
+        "Panel 1"
+      ],
+      [
+        "Model Type",
+        "Table 9"
+      ],
+      [
+        "Discarded Content",
+        "discarded_page_number_artifact_18 (discarded)"
+      ],
+      [
+        "First Emblem",
+        "Taoism"
+      ],
+      [
+        "Quantization Method",
+        "VQ Module"
+      ],
+      [
+        "Bounding Box",
+        "Discarded_Metadata_Slot_Page20 (discarded)"
+      ],
+      [
+        "Empty_discarded_annotation_marker_page_21 (discarded)",
+        "Figure 10"
+      ],
+      [
+        "Dual-Condition Framework",
+        "Numeric Character 7"
+      ],
+      [
+        "Chameleon",
+        "Visual Understanding Performance Comparison (table)"
+      ],
+      [
+        "Bunk Bed",
+        "Image Collage"
+      ],
+      [
+        "Bounding Box",
+        "discarded_instruction_fragment_page19 (discarded)"
+      ],
+      [
+        "Multimodal Models",
+        "Reference List"
+      ],
+      [
+        "Model Type",
+        "Table 9: Inference latency (s) comparison (table)"
+      ],
+      [
+        "Non-Peer-Reviewed Contributions",
+        "Preprint. Under Review."
+      ],
+      [
+        "DALLE-2",
+        "Ramesh Et Al."
+      ],
+      [
+        "Figure 7 - Qualitative Comparison of Image Reconstruction (image)",
+        "Man In Formal Attire"
+      ],
+      [
+        "Layout Parsing Pipeline",
+        "discarded_page_number_artifact_18 (discarded)"
+      ],
+      [
+        "Light Brown Tabby Cat",
+        "Serene Nature Scene"
+      ],
+      [
+        "Manuscript Processing System",
+        "manuscript_status_header (discarded)"
+      ],
+      [
+        "Table_13_WISE_Knowledge_Reasoning_Comparison (table)",
+        "Wu et al."
+      ],
+      [
+        "Figure 8",
+        "Whimsical Feline Garden Series (illustrative digital art)"
+      ],
+      [
+        "Procedural Artifact",
+        "Semantic Content"
+      ],
+      [
+        "Page 8",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Full-Body Shot",
+        "Skateboarding Action Series (image)"
+      ],
+      [
+        "Adversarial Training",
+        "UniLIP"
+      ],
+      [
+        "Discarded Content",
+        "PDF Parsing"
+      ],
+      [
+        "Knowledge Retrieval",
+        "Metadata Artifact"
+      ],
+      [
+        "Cosine",
+        "Table 11: Ablation of Distillation Loss Types and Weights in UniLIP (table)"
+      ],
+      [
+        "Emu3-Chat",
+        "Wang et al."
+      ],
+      [
+        "Esser et al.",
+        "Table 4: Evaluation of text-to-image generation ability on GenEval and WISE benchmark (table)"
+      ],
+      [
+        "Page 19",
+        "discarded_instruction_fragment_page19 (discarded)"
+      ],
+      [
+        "UniLIP Framework",
+        "Vision-Language Modeling"
+      ],
+      [
+        "Multimodal Understanding",
+        "Reconstruction Training Strategies"
+      ],
+      [
+        "UniLIP Image Reconstruction Equation (equation)",
+        "Vision-Language Model"
+      ],
+      [
+        "Mathematical Equation Analysis",
+        "UniLIP Image Reconstruction Equation (equation)"
+      ],
+      [
+        "Content Presentation",
+        "empty_discarded_segment_page9_marker (discarded)"
+      ],
+      [
+        "Preprint",
+        "preprint_status_notification (discarded)"
+      ],
+      [
+        "ImgEdit Benchmark Performance Comparison (table)",
+        "Instruct-P2P"
+      ],
+      [
+        "Table 4: Evaluation of text-to-image generation ability on GenEval and WISE benchmark (table)",
+        "Wu et al."
+      ],
+      [
+        "Reference List",
+        "Vision-Language Systems"
+      ],
+      [
+        "Ablation Study of Reconstruction Training Strategies in UniLIP (table)",
+        "Table 6"
+      ],
+      [
+        "preprint_status_notice (discarded)",
+        "rFID Scores"
+      ],
+      [
+        "Bounding Box",
+        "Empty_discarded_annotation_marker_page_21 (discarded)"
+      ],
+      [
+        "Discarded Content Analysis",
+        "Qualitative Comparisons"
+      ],
+      [
+        "Bounding Box",
+        "orphaned_page_number_7 (discarded)"
+      ],
+      [
+        "Visual Understanding Benchmarks",
+        "Visual Understanding Performance Comparison (table)"
+      ],
+      [
+        "Discarded_Metadata_Slot_Page20 (discarded)",
+        "Page 20"
+      ],
+      [
+        "Squared Euclidean Norm",
+        "UniLIP Stage 2 Self-Distillation Loss (equation)"
+      ],
+      [
+        "Thematic Consistency",
+        "discarded_preprint_notice (discarded)"
+      ],
+      [
+        "Autumnal Forest Scene",
+        "Forest Environment"
+      ],
+      [
+        "Numeric Character 9",
+        "Pagination Convention"
+      ],
+      [
+        "Academic Paper Appendix",
+        "empty_layout_artifact_on_page_14 (discarded)"
+      ],
+      [
+        "Page 10",
+        "preprint_status_note (discarded)"
+      ],
+      [
+        "Experimental Outcomes",
+        "manuscript_status_watermark (discarded)"
+      ],
+      [
+        "Two-Stage Training Process",
+        "UniLIP Image Reconstruction Equation (equation)"
+      ],
+      [
+        "Knowledge Retrieval System",
+        "discarded_page_number_or_label_6 (discarded)"
+      ],
+      [
+        "Qualitative Results of Image Generation and Editing (image)",
+        "Sleeping Cat Under A Sunhat"
+      ],
+      [
+        "Interior Design Concept",
+        "Vibrant Playful Bunk Bed"
+      ],
+      [
+        "Energy Drink",
+        "Fresh Fruit Garnish"
+      ],
+      [
+        "BAGEL",
+        "Overall Score"
+      ],
+      [
+        "DALLE-2",
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)"
+      ],
+      [
+        "Metadata Reconstruction",
+        "discarded_page_number_indicator_19 (discarded)"
+      ],
+      [
+        "BAGEL",
+        "Table_13_WISE_Knowledge_Reasoning_Comparison (table)"
+      ],
+      [
+        "ImgEdit Benchmark",
+        "UniWorld-V1"
+      ],
+      [
+        "Emu2",
+        "Table 2"
+      ],
+      [
+        "CLIP",
+        "Self-Distillation"
+      ],
+      [
+        "OCR Post-Processing",
+        "page_number_13_marker (discarded)"
+      ],
+      [
+        "Show-O",
+        "Visual Understanding Performance Comparison (table)"
+      ],
+      [
+        "Multimodal Models",
+        "page_number_13_marker (discarded)"
+      ],
+      [
+        "CLIP-based Reconstruction Performance Comparison (table)",
+        "Tokenflow"
+      ],
+      [
+        "Document Provenance",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "ImgEdit Benchmark",
+        "UltraEdit"
+      ],
+      [
+        "Dual Conditions",
+        "Visual Understanding Performance Comparison (table)"
+      ],
+      [
+        "DC-AE-f32c32",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Peer Review",
+        "Under Review"
+      ],
+      [
+        "Qualitative Results of Image Generation and Editing (image)",
+        "Skeleton Reading A Book Amidst Flowers"
+      ],
+      [
+        "Diffusion Transformer",
+        "Multimodal Large Language Model"
+      ],
+      [
+        "Page Index",
+        "preprint_status_disclaimer_page_18 (discarded)"
+      ],
+      [
+        "CLIP-based Reconstruction Performance Comparison (table)",
+        "SSIM"
+      ],
+      [
+        "Academic Document",
+        "Computational Vision Research"
+      ],
+      [
+        "Feature Preservation",
+        "Table 11: Ablation of Distillation Loss Types and Weights in UniLIP (table)"
+      ],
+      [
+        "Mountain Reflecting In A Lake",
+        "Qualitative Results of Image Generation and Editing (image)"
+      ],
+      [
+        "Pagination Formatting",
+        "discarded_page_number_artifact_18 (discarded)"
+      ],
+      [
+        "Sana-1.6B",
+        "Table 4: Evaluation of text-to-image generation ability on GenEval and WISE benchmark (table)"
+      ],
+      [
+        "Bounding Box",
+        "Numeric String '18'"
+      ],
+      [
+        "Discarded_Metadata_Slot_Page20 (discarded)",
+        "Parsing Error"
+      ],
+      [
+        "Table_13_WISE_Knowledge_Reasoning_Comparison (table)",
+        "UniLIP-3B"
+      ],
+      [
+        "Preprint",
+        "Table 5"
+      ],
+      [
+        "Five Abstract Paintings (image)",
+        "Fourth Piece"
+      ],
+      [
+        "SD3.5-Large",
+        "Table_13_WISE_Knowledge_Reasoning_Comparison (table)"
+      ],
+      [
+        "Composite Artwork",
+        "Serene Nature Scene"
+      ],
+      [
+        "Document",
+        "Editorial Decision"
+      ],
+      [
+        "Preprint. Under Review.",
+        "Thematic Consistency"
+      ],
+      [
+        "Esser et al.",
+        "SD3.5-Large"
+      ],
+      [
+        "Autumn Forest Panorama (image)",
+        "Forest Environment"
+      ],
+      [
+        "Stage 1",
+        "Stage 1 Reconstruction Loss (equation)"
+      ],
+      [
+        "Mmbench",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Ablation Study of Reconstruction Training Strategies in UniLIP (table)",
+        "MMBench"
+      ],
+      [
+        "Mountain Forest Cabin Landscape (image)",
+        "Overcast Sky"
+      ],
+      [
+        "Shed",
+        "Shed in Blossom Garden (image)"
+      ],
+      [
+        "Ablation Studies",
+        "Preprint"
+      ],
+      [
+        "Creative Direction",
+        "discarded_preprint_notice (discarded)"
+      ],
+      [
+        "Mathematical Equation Analysis",
+        "UniLIP Stage 2 Self-Distillation Loss (equation)"
+      ],
+      [
+        "Pink and Red Stop Signs Composite (image)",
+        "Visual Analysis"
+      ],
+      [
+        "A100 GPU",
+        "UniLIP-1B"
+      ],
+      [
+        "Discarded Content",
+        "discarded_section_number_3 (discarded)"
+      ],
+      [
+        "Seed-X",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Discarded Content",
+        "empty_positional_discarded_fragment_p15 (discarded)"
+      ],
+      [
+        "Document Processing Error",
+        "Page Number Artifact"
+      ],
+      [
+        "Blue Dragon",
+        "Visual Comparison"
+      ],
+      [
+        "CLIP",
+        "Dragon-to-Cat Visual Comparison (image)"
+      ],
+      [
+        "Bunk Bed",
+        "Traditional Wooden Bunk Bed"
+      ],
+      [
+        "ImgEdit Benchmark",
+        "OmniGen"
+      ],
+      [
+        "Black Bear",
+        "Dragon-to-Cat Visual Comparison (image)"
+      ],
+      [
+        "Rombach et al.",
+        "Table_13_WISE_Knowledge_Reasoning_Comparison (table)"
+      ],
+      [
+        "Sana-1.6B",
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)"
+      ],
+      [
+        "Citation Number",
+        "Discarded Content"
+      ],
+      [
+        "Janus-Pro-7B",
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)"
+      ],
+      [
+        "Position",
+        "UniLIP-3B"
+      ],
+      [
+        "Content Curation",
+        "discarded_preprint_notice (discarded)"
+      ],
+      [
+        "ILLUME",
+        "Visual Understanding Performance Comparison (table)"
+      ],
+      [
+        "Isolated Numeric Text",
+        "Page 16"
+      ],
+      [
+        "Forward Reconstruction Mapping",
+        "Reconstructed Image"
+      ],
+      [
+        "Five Abstract Paintings (image)",
+        "Third Artwork"
+      ],
+      [
+        "Knowledge Distillation",
+        "Stage Two Composite Loss Function (equation)"
+      ],
+      [
+        "Creative Prompt Sequence",
+        "preprint_status_disclaimer_page_18 (discarded)"
+      ],
+      [
+        "CLIP-Based Image Reconstruction",
+        "Table 2"
+      ],
+      [
+        "Section Method",
+        "discarded_section_number_3 (discarded)"
+      ],
+      [
+        "Ramesh Et Al.",
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)"
+      ],
+      [
+        "Discarded Content",
+        "Section 4"
+      ],
+      [
+        "Literature Aggregation System",
+        "Provenance Tracking"
+      ],
+      [
+        "Glass Cube",
+        "Tiger Cub"
+      ],
+      [
+        "Position",
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)"
+      ],
+      [
+        "Training Regimen",
+        "orphaned_page_number_7 (discarded)"
+      ],
+      [
+        "Close-Up",
+        "Skateboarding Action Series (image)"
+      ],
+      [
+        "Magic Wand",
+        "Panel 4"
+      ],
+      [
+        "MMBench",
+        "Reconstruction and Understanding Performance Comparison of UniLIP vs. Frozen CLIP (table)"
+      ],
+      [
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)",
+        "Two Obj."
+      ],
+      [
+        "Cultural Knowledge",
+        "Table_13_WISE_Knowledge_Reasoning_Comparison (table)"
+      ],
+      [
+        "Section 4.3",
+        "Table 8"
+      ],
+      [
+        "Numeric Character 3",
+        "Page 2"
+      ],
+      [
+        "GenEval",
+        "Table 4: Evaluation of text-to-image generation ability on GenEval and WISE benchmark (table)"
+      ],
+      [
+        "Training Stage 2",
+        "Training Stage Ablation Study for UniLIP (table)"
+      ],
+      [
+        "Colors",
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)"
+      ],
+      [
+        "Li et al.",
+        "Visual Understanding Performance Comparison (table)"
+      ],
+      [
+        "Performance Benchmarks",
+        "UniLIP Framework"
+      ],
+      [
+        "DiT",
+        "Dual-Condition Architecture"
+      ],
+      [
+        "Chen et al.",
+        "Janus-Pro-7B"
+      ],
+      [
+        "Discarded Content",
+        "Multimodal Learning"
+      ],
+      [
+        "Image Composition",
+        "Stop Sign"
+      ],
+      [
+        "MME-P",
+        "Table 11: Ablation of Distillation Loss Types and Weights in UniLIP (table)"
+      ],
+      [
+        "Section B.3",
+        "empty_layout_artifact_on_page_14 (discarded)"
+      ],
+      [
+        "Fantastical Lion-Like Creature",
+        "Lush Greenery With Water"
+      ],
+      [
+        "CLIP",
+        "preprint_status_notice_page20 (discarded)"
+      ],
+      [
+        "Vibrant Colors",
+        "Whimsical Feline Garden Series (illustrative digital art)"
+      ],
+      [
+        "Understanding And Generation Models",
+        "UniLIP-3B"
+      ],
+      [
+        "Bounding Box [490, 948, 508, 959]",
+        "page_number_13_marker (discarded)"
+      ],
+      [
+        "Ablation Study of Reconstruction Training Strategies in UniLIP (table)",
+        "UniLIP"
+      ],
+      [
+        "Content Fragment",
+        "Discarded Content"
+      ],
+      [
+        "CLIP-based Reconstruction Performance Comparison (table)",
+        "Lightweight Decoder"
+      ],
+      [
+        "Post-Processing Error",
+        "discarded_page_number_artifact_17 (discarded)"
+      ],
+      [
+        "Harmon",
+        "Visual Understanding Performance Comparison (table)"
+      ],
+      [
+        "Discarded Content",
+        "empty_citation_marker_discarded (discarded)"
+      ],
+      [
+        "CLIP-Based Reconstruction Methods Comparison (scientific diagram)",
+        "Reconstruction Quality"
+      ],
+      [
+        "Page 6",
+        "Preprint. Under Review."
+      ],
+      [
+        "Stage Two Composite Loss Function (equation)",
+        "Vision-Language Model"
+      ],
+      [
+        "UniLIP-3B",
+        "Wang Et Al."
+      ],
+      [
+        "PDF-to-Text Conversion",
+        "orphaned_page_number_7 (discarded)"
+      ],
+      [
+        "Butterflies",
+        "Figure 7 - Qualitative Comparison of Image Reconstruction (image)"
+      ],
+      [
+        "ImgEdit",
+        "Training Stage Ablation Study for UniLIP (table)"
+      ],
+      [
+        "Image Reconstruction",
+        "Reconstruction and Understanding Performance Comparison of UniLIP vs. Frozen CLIP (table)"
+      ],
+      [
+        "Pumpkin Lantern",
+        "Young Witch"
+      ],
+      [
+        "Document Maturity",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "TokenFlow",
+        "UniLIP Model"
+      ],
+      [
+        "Anthropomorphic Pineapple Drivers (image)",
+        "Pineapple"
+      ],
+      [
+        "CLIP Features",
+        "Stage 1 Reconstruction Loss (equation)"
+      ],
+      [
+        "Discarded Content",
+        "orphaned_page_marker_5 (discarded)"
+      ],
+      [
+        "Birdhouse Image",
+        "Reconstruction Quality"
+      ],
+      [
+        "CLIP Adaptation",
+        "spurious_page_number_artifact (discarded)"
+      ],
+      [
+        "Fluffy Orange Tabby Cat",
+        "Whimsical Feline Garden Series (illustrative digital art)"
+      ],
+      [
+        "Image Composition",
+        "Pink and Red Stop Signs Composite (image)"
+      ],
+      [
+        "Character 2",
+        "discarded_page_number_2 (discarded)"
+      ],
+      [
+        "Conclusion Section",
+        "UniLIP"
+      ],
+      [
+        "Blue Sky Background",
+        "Image Panel Sequence"
+      ],
+      [
+        "Preprint. Under Review.",
+        "Section F"
+      ],
+      [
+        "UniLIP",
+        "WISE"
+      ],
+      [
+        "DiT",
+        "Table 4: Evaluation of text-to-image generation ability on GenEval and WISE benchmark (table)"
+      ],
+      [
+        "Preprint. Under Review.",
+        "preprint_status_notice_page20 (discarded)"
+      ],
+      [
+        "ImgEdit Benchmark Performance Comparison (table)",
+        "MagicBrush"
+      ],
+      [
+        "ImgEdit",
+        "UniLIP Encoder"
+      ],
+      [
+        "ArXiv Preprints",
+        "preprint_status_note (discarded)"
+      ],
+      [
+        "Flower Garden",
+        "Shed in Blossom Garden (image)"
+      ],
+      [
+        "Ablation Study of Image Tokenizers for Reference and Target Images (table)",
+        "VAE Encoder"
+      ],
+      [
+        "Distillation Loss",
+        "Reconstruction Training Loss and Performance Curves (scientific figure)"
+      ],
+      [
+        "Show-O",
+        "Xie et al."
+      ],
+      [
+        "Classifier-Free Guidance",
+        "Stage Two Composite Loss Function (equation)"
+      ],
+      [
+        "SANA",
+        "Table 4: Evaluation of text-to-image generation ability on GenEval and WISE benchmark (table)"
+      ],
+      [
+        "Scholarly Communication Pipeline",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Figure 7 - Qualitative Comparison of Image Reconstruction (image)",
+        "UniLIP"
+      ],
+      [
+        "Composite Loss Function",
+        "Mean Squared Error"
+      ],
+      [
+        "Discarded Content Analysis",
+        "empty_citation_marker_discarded (discarded)"
+      ],
+      [
+        "Representation Learning",
+        "UniLIP Framework"
+      ],
+      [
+        "Academic Preprint",
+        "Training Strategies"
+      ],
+      [
+        "Close-Up",
+        "Skateboard"
+      ],
+      [
+        "Composite Artwork",
+        "Whimsical Feline Garden Series (illustrative digital art)"
+      ],
+      [
+        "Brooks Et Al.",
+        "ImgEdit Benchmark Performance Comparison (table)"
+      ],
+      [
+        "Neural Rendering",
+        "UniLIP Image Reconstruction Equation (equation)"
+      ],
+      [
+        "Training Stage 3",
+        "Training Stage Ablation Study for UniLIP (table)"
+      ],
+      [
+        "Self Distillation",
+        "Stage 2"
+      ],
+      [
+        "Diffusion Decoder Method",
+        "Inconsistent Reconstruction"
+      ],
+      [
+        "Glass Cube",
+        "Tiger Cub Glass Cube Series (image)"
+      ],
+      [
+        "Dual-Condition Architecture",
+        "UniLIP Image Reconstruction Equation (equation)"
+      ],
+      [
+        "Discarded Content",
+        "Dual-Condition Architecture"
+      ],
+      [
+        "Table 12",
+        "Text-To-Image Generation"
+      ],
+      [
+        "Bai et al.",
+        "Visual Understanding Performance Comparison (table)"
+      ],
+      [
+        "Outdoor Park",
+        "Skateboarder"
+      ],
+      [
+        "Page 8",
+        "orphaned_page_number_9 (discarded)"
+      ],
+      [
+        "Discarded Content Analysis",
+        "Scholarly Communication Pipeline"
+      ],
+      [
+        "ImgEdit Benchmark Performance Comparison (table)",
+        "UniLIP-3B"
+      ],
+      [
+        "Discarded Content",
+        "Empty Formatting Artifact on Page 10 (discarded)"
+      ],
+      [
+        "Dual-Condition Architecture",
+        "Dual-Condition Architecture for Image Editing (diagram)"
+      ],
+      [
+        "Bai et al.",
+        "Qwen2.5-VL"
+      ],
+      [
+        "Stage 2",
+        "UniLIP"
+      ],
+      [
+        "Suburban Area",
+        "Yellow School Bus"
+      ],
+      [
+        "LLaVA-OV",
+        "Li et al."
+      ],
+      [
+        "Skateboarder",
+        "Skateboarding Action Series (image)"
+      ],
+      [
+        "Qualitative Results of Image Generation and Editing (image)",
+        "Shed Surrounded By Flower Garden And Blossoming Trees"
+      ],
+      [
+        "Bbox Coordinates",
+        "Discarded Content"
+      ],
+      [
+        "Reconstruction and Understanding Performance Comparison of UniLIP vs. Frozen CLIP (table)",
+        "SSIM"
+      ],
+      [
+        "Multimodal Learning",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Data Incompleteness",
+        "Document Processing"
+      ],
+      [
+        "Document Processing Pipeline",
+        "PDF-to-Text Conversion"
+      ],
+      [
+        "Version Control",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Lin Et Al.",
+        "UniWorld-V1"
+      ],
+      [
+        "CLIP-Based Image Reconstruction",
+        "UniLIP"
+      ],
+      [
+        "A100 GPU",
+        "UniLIP-3B"
+      ],
+      [
+        "Qualitative Results of Image Generation and Editing (image)",
+        "UniLIP Model"
+      ],
+      [
+        "Pineapple",
+        "Vehicle"
+      ],
+      [
+        "ImgEdit Benchmark",
+        "ImgEdit Benchmark Performance Comparison (table)"
+      ],
+      [
+        "ImgEdit",
+        "UniLIP-1B"
+      ],
+      [
+        "Knowledge Retrieval System",
+        "Post-Processing Error"
+      ],
+      [
+        "Image Generation",
+        "Two Green Dinosaurs Hatching From Eggs"
+      ],
+      [
+        "Space Knowledge",
+        "UniLIP-1B"
+      ],
+      [
+        "Academic Publishing Workflow",
+        "Page 12"
+      ],
+      [
+        "Lush Green Forest",
+        "Tiger Cub Glass Cube Series (image)"
+      ],
+      [
+        "MiniGPT-4",
+        "UniLIP"
+      ],
+      [
+        "Mountain Range",
+        "Wooden Cabin"
+      ],
+      [
+        "Self-Supervised Learning",
+        "UniLIP"
+      ],
+      [
+        "Multi-Modal Hidden States",
+        "UniLIP"
+      ],
+      [
+        "BLIP3-o-4B",
+        "Table 4: Evaluation of text-to-image generation ability on GenEval and WISE benchmark (table)"
+      ],
+      [
+        "Page Number Artifact",
+        "spurious_page_number_artifact (discarded)"
+      ],
+      [
+        "Bunk Bed Themed Room Designs (image collage)",
+        "Shared Living Space"
+      ],
+      [
+        "InternVL3",
+        "Zhu et al."
+      ],
+      [
+        "Creative Direction",
+        "Discarded Content Analysis"
+      ],
+      [
+        "Discarded Content",
+        "Structural Revision"
+      ],
+      [
+        "Learned Perceptual Image Patch Similarity",
+        "Loss Function"
+      ],
+      [
+        "Five Abstract Paintings (image)",
+        "Modern Art Movements"
+      ],
+      [
+        "Ablation Study of Reconstruction Training Strategies in UniLIP (table)",
+        "rFID"
+      ],
+      [
+        "ImgEdit Benchmark",
+        "UniLIP-1B"
+      ],
+      [
+        "Isolated Numeric Text",
+        "discarded_page_number_artifact_17 (discarded)"
+      ],
+      [
+        "Tiger Cub",
+        "Waterfall"
+      ],
+      [
+        "Ablation Study",
+        "Page 8"
+      ],
+      [
+        "CLIP-Based Reconstruction Methods Comparison (scientific diagram)",
+        "Diffusion Decoder Method"
+      ],
+      [
+        "Dynamic Action Shot",
+        "Skateboarding Action Series (image)"
+      ],
+      [
+        "Page 9",
+        "Preprint Under Review"
+      ],
+      [
+        "CLIP-based Reconstruction Performance Comparison (table)",
+        "Table 2"
+      ],
+      [
+        "Biology Knowledge",
+        "Table_13_WISE_Knowledge_Reasoning_Comparison (table)"
+      ],
+      [
+        "Layout-Level Noise",
+        "spurious_page_number_artifact (discarded)"
+      ],
+      [
+        "Literature Aggregation System",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "MagicBrush",
+        "Stage Two Composite Loss Function (equation)"
+      ],
+      [
+        "Page 11",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Taoist Emblems of Balance and Harmony (image)",
+        "Yin-Yang Symbol"
+      ],
+      [
+        "Discriminator Network",
+        "Stage Two Composite Loss Function (equation)"
+      ],
+      [
+        "MME-P",
+        "Reconstruction and Understanding Performance Comparison of UniLIP vs. Frozen CLIP (table)"
+      ],
+      [
+        "Low-Angle Shot",
+        "Skateboarding Action Series (image)"
+      ],
+      [
+        "BLIP3-o-4B",
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)"
+      ],
+      [
+        "Car",
+        "Panel 1"
+      ],
+      [
+        "Numeric String '13'",
+        "page_number_13_marker (discarded)"
+      ],
+      [
+        "Image Editing",
+        "Shed Surrounded By Flower Garden And Blossoming Trees"
+      ],
+      [
+        "Halloween-Themed Visual Narrative (image)",
+        "Panel 2"
+      ],
+      [
+        "Bounding Box",
+        "discarded_page_number_artifact_18 (discarded)"
+      ],
+      [
+        "Dog Wearing Goggles In Vehicle",
+        "Qualitative Results of Image Generation and Editing (image)"
+      ],
+      [
+        "Bounding Box [174, 34, 328, 46]",
+        "Discarded Content"
+      ],
+      [
+        "Dragon-to-Cat Visual Comparison (image)",
+        "Visual Comparison"
+      ],
+      [
+        "Physics Knowledge",
+        "Table_13_WISE_Knowledge_Reasoning_Comparison (table)"
+      ],
+      [
+        "Evergreen Forest",
+        "Wooden Cabin"
+      ],
+      [
+        "Generative Vision Systems",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Training Stage Ablation Study for UniLIP (table)",
+        "UniLIP"
+      ],
+      [
+        "Academic Metadata",
+        "discarded_preprint_notice (discarded)"
+      ],
+      [
+        "Ablation Study of Reconstruction Training Strategies in UniLIP (table)",
+        "Self-Distillation"
+      ],
+      [
+        "CLIP-based Reconstruction Performance Comparison (table)",
+        "PSNR"
+      ],
+      [
+        "Image Composition",
+        "Lighting Variation"
+      ],
+      [
+        "Dual-Condition Design",
+        "UniLIP Architecture"
+      ],
+      [
+        "Bounding Box Coordinates",
+        "empty_positional_discarded_fragment_p15 (discarded)"
+      ],
+      [
+        "Realistic Visual Style",
+        "Tiger Cub"
+      ],
+      [
+        "Empty Formatting Artifact on Page 10 (discarded)",
+        "Page Index"
+      ],
+      [
+        "Autoencoding Theory",
+        "UniLIP"
+      ],
+      [
+        "Semantic Content",
+        "discarded_page_number_artifact_18 (discarded)"
+      ],
+      [
+        "CLIP Features",
+        "Pixel Decoder"
+      ],
+      [
+        "Bunk Bed Themed Room Designs (image collage)",
+        "Image Collage"
+      ],
+      [
+        "CLIP-based Reconstruction Performance Comparison (table)",
+        "Qu Et Al."
+      ],
+      [
+        "Discarded Content",
+        "Section 4.1"
+      ],
+      [
+        "Feature Preservation Strategy",
+        "Visual Understanding Performance Comparison (table)"
+      ],
+      [
+        "Bbox",
+        "discarded_citation_marker_12 (discarded)"
+      ],
+      [
+        "Document Processing",
+        "discarded_page_number_2 (discarded)"
+      ],
+      [
+        "Citation Integrity",
+        "Discarded Content Analysis"
+      ],
+      [
+        "Beverage Presentation",
+        "Green Smoothie"
+      ],
+      [
+        "Rombach et al.",
+        "SDv1.5"
+      ],
+      [
+        "Training Stage 1",
+        "Training Stage Ablation Study for UniLIP (table)"
+      ],
+      [
+        "Image Reconstruction",
+        "UniLIP"
+      ],
+      [
+        "MetaQuery-XL",
+        "Pan et al."
+      ],
+      [
+        "Table 2",
+        "UniLIP"
+      ],
+      [
+        "BLIP3-o",
+        "Visual Understanding Performance Comparison (table)"
+      ],
+      [
+        "LWM-7B",
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)"
+      ],
+      [
+        "Stage Two Composite Loss Function (equation)",
+        "Student Model"
+      ],
+      [
+        "MSE",
+        "UniLIP Model"
+      ],
+      [
+        "Ablation Study of Reconstruction Training Strategies in UniLIP (table)",
+        "Image Reconstruction"
+      ],
+      [
+        "Section 4.1",
+        "discarded_page_number_or_label_6 (discarded)"
+      ],
+      [
+        "Citation Trail",
+        "orphaned_citation_marker_14 (discarded)"
+      ],
+      [
+        "Image Editing",
+        "Person With Rainbow Cloud Face Paint"
+      ],
+      [
+        "Tiger Cub Glass Cube Series (image)",
+        "Waterfall"
+      ],
+      [
+        "Reconstruction Training",
+        "spurious_page_number_artifact (discarded)"
+      ],
+      [
+        "Halloween-Themed Visual Narrative (image)",
+        "Panel 4"
+      ],
+      [
+        "Butterflies",
+        "Image Reconstruction"
+      ],
+      [
+        "ImgEdit Benchmark Performance Comparison (table)",
+        "Lin Et Al."
+      ],
+      [
+        "Show-O",
+        "UniLIP"
+      ],
+      [
+        "ArXiv",
+        "preprint_status_disclaimer (discarded)"
+      ],
+      [
+        "Dual Conditions",
+        "UniLIP"
+      ],
+      [
+        "ArXiv",
+        "Preprint. Under Review."
+      ],
+      [
+        "Multimodal Models",
+        "Preprint. Under Review."
+      ],
+      [
+        "Dual-Condition Architecture for Image Editing (diagram)",
+        "Generated Image"
+      ],
+      [
+        "Crust",
+        "Unilip"
+      ],
+      [
+        "Bounding Box",
+        "page_transition_artifact_8 (discarded)"
+      ],
+      [
+        "Discarded Content",
+        "Provenance Tracking"
+      ],
+      [
+        "Bus Parking Lot",
+        "Yellow School Buses Collage (image)"
+      ],
+      [
+        "Bunk Bed",
+        "Minimalist Modern Bunk Bed"
+      ],
+      [
+        "Academic Metadata",
+        "Preprint. Under Review."
+      ],
+      [
+        "Ablation Study of Image Tokenizers for Reference and Target Images (table)",
+        "Table 8"
+      ],
+      [
+        "Discarded Content",
+        "manuscript_status_header (discarded)"
+      ],
+      [
+        "ILLUME",
+        "Wang et al."
+      ],
+      [
+        "Table 4: Evaluation of text-to-image generation ability on GenEval and WISE benchmark (table)",
+        "WISE"
+      ],
+      [
+        "Forward Reconstruction Mapping",
+        "Input Image"
+      ],
+      [
+        "CLIP Adaptation",
+        "Discarded Content"
+      ],
+      [
+        "Discarded Content",
+        "discarded_page_number_or_label_6 (discarded)"
+      ],
+      [
+        "CLIP-based Reconstruction Performance Comparison (table)",
+        "Emu2"
+      ],
+      [
+        "CVPR",
+        "Research Paper"
+      ],
+      [
+        "Academic Preprint Repository",
+        "Research Paper"
+      ],
+      [
+        "Diffusion Transformers",
+        "Discarded Content"
+      ],
+      [
+        "Fruit-Infused Energy Drink Collage (image)",
+        "Tropical Smoothie"
+      ],
+      [
+        "ILLUME",
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)"
+      ],
+      [
+        "Open Access Repository",
+        "Preprint"
+      ],
+      [
+        "Pagination Continuity",
+        "discarded_page_number_indicator_19 (discarded)"
+      ],
+      [
+        "Red Motorcycle",
+        "Red Motorcycle on Concrete Surface (image)"
+      ],
+      [
+        "Multimodal Learning",
+        "Seed-X"
+      ],
+      [
+        "Pink Stop Sign",
+        "Stop Sign"
+      ],
+      [
+        "DALLE-3",
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)"
+      ],
+      [
+        "CLIP-Based Reconstruction Methods",
+        "CLIP-Based Reconstruction Methods Comparison (scientific diagram)"
+      ],
+      [
+        "Adversarial Training",
+        "Discriminator Network"
+      ],
+      [
+        "Under Review",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Projected Feature Space",
+        "Projection Function"
+      ],
+      [
+        "Overall Score",
+        "UniLIP-1B"
+      ],
+      [
+        "Discarded Content",
+        "empty_layout_artifact_on_page_14 (discarded)"
+      ],
+      [
+        "Connector",
+        "DiT"
+      ],
+      [
+        "CLIP-Based Reconstruction Methods Comparison (scientific diagram)",
+        "Semantic Degradation"
+      ],
+      [
+        "Red Tram",
+        "Yellow School Buses Collage (image)"
+      ],
+      [
+        "GPT-4o",
+        "ImgEdit Benchmark"
+      ],
+      [
+        "ImgEdit Benchmark",
+        "MagicBrush"
+      ],
+      [
+        "Pixel Decoder",
+        "Projection Module"
+      ],
+      [
+        "Pink and Red Stop Signs Composite (image)",
+        "Stop Sign"
+      ],
+      [
+        "Distillation Loss",
+        "Feature Preservation"
+      ],
+      [
+        "Stage Two Composite Loss Function (equation)",
+        "Teacher Model"
+      ],
+      [
+        "Figure 7 - Qualitative Comparison of Image Reconstruction (image)",
+        "Image Reconstruction"
+      ],
+      [
+        "Ablation Study of Reconstruction Training Strategies in UniLIP (table)",
+        "MME-P"
+      ],
+      [
+        "Image Reconstruction",
+        "UniLIP Stage 2 Self-Distillation Loss (equation)"
+      ],
+      [
+        "Han Et Al.",
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)"
+      ],
+      [
+        "Table 2",
+        "VILA-U"
+      ],
+      [
+        "Bounding Box Coordinates",
+        "left-margin layout artifact (discarded)"
+      ],
+      [
+        "Mean Squared Error Loss",
+        "Multi-Objective Optimization Criterion"
+      ],
+      [
+        "Person With Rainbow Cloud Face Paint",
+        "Qualitative Results of Image Generation and Editing (image)"
+      ],
+      [
+        "Person With Clean Face",
+        "Qualitative Results of Image Generation and Editing (image)"
+      ],
+      [
+        "Realistic Visual Style",
+        "Tiger Cub Glass Cube Series (image)"
+      ],
+      [
+        "Discarded Content",
+        "Discarded_Metadata_Slot_Page20 (discarded)"
+      ],
+      [
+        "Stage 2",
+        "UniLIP Reconstruction Training Diagram (image)"
+      ],
+      [
+        "Golden-Orange Cat",
+        "Straw Hat"
+      ],
+      [
+        "Reconstruction Loss",
+        "Subplot (a)"
+      ],
+      [
+        "Frozen CLIP",
+        "UniLIP"
+      ],
+      [
+        "Lighting Variation",
+        "Shed in Blossom Garden (image)"
+      ],
+      [
+        "Discarded Content",
+        "discarded_instruction_fragment_page19 (discarded)"
+      ],
+      [
+        "GenEval",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Page 15",
+        "empty_positional_discarded_fragment_p15 (discarded)"
+      ],
+      [
+        "Fifth Painting",
+        "Five Abstract Paintings (image)"
+      ],
+      [
+        "Stage Two Composite Loss Function (equation)",
+        "WISE"
+      ],
+      [
+        "Pink Stop Sign",
+        "Pink and Red Stop Signs Composite (image)"
+      ],
+      [
+        "Page 19",
+        "discarded_page_number_indicator_19 (discarded)"
+      ],
+      [
+        "Under Review",
+        "manuscript_status_watermark (discarded)"
+      ],
+      [
+        "Page 2",
+        "Section Method"
+      ],
+      [
+        "Content Extraction System",
+        "page_transition_artifact_8 (discarded)"
+      ],
+      [
+        "Gray Tabby Cat",
+        "Whimsical Feline Garden Series (illustrative digital art)"
+      ],
+      [
+        "False Indexing",
+        "discarded_page_number_artifact_17 (discarded)"
+      ],
+      [
+        "Blossom Trees",
+        "Flower Garden"
+      ],
+      [
+        "Discarded Content Analysis",
+        "empty_layout_artifact_on_page_14 (discarded)"
+      ],
+      [
+        "Table_13_WISE_Knowledge_Reasoning_Comparison (table)",
+        "WISE Benchmark"
+      ],
+      [
+        "Table 9: Inference latency (s) comparison (table)",
+        "UniLIP-3B"
+      ],
+      [
+        "Ablation Study of Reconstruction Training Strategies in UniLIP (table)",
+        "TextVQA"
+      ],
+      [
+        "VILA-U",
+        "Wu Et Al."
+      ],
+      [
+        "Dual-Condition Framework",
+        "MLLM"
+      ],
+      [
+        "Discarded Content Analysis",
+        "manuscript_status_disclaimer (discarded)"
+      ],
+      [
+        "Bunk Bed Themed Room Designs (image collage)",
+        "Traditional Wooden Bunk Bed"
+      ],
+      [
+        "Image Reconstruction",
+        "Reconstruction Training Strategies"
+      ],
+      [
+        "Orange Tabby Cat",
+        "Visual Comparison"
+      ],
+      [
+        "ImgEdit",
+        "UniLIP"
+      ],
+      [
+        "Child Playing With Dough",
+        "Figure 7 - Qualitative Comparison of Image Reconstruction (image)"
+      ],
+      [
+        "Empty Formatting Artifact on Page 10 (discarded)",
+        "PDF Rendering"
+      ],
+      [
+        "Contributions List",
+        "spurious_page_number_artifact (discarded)"
+      ],
+      [
+        "CLIP Visual Encoder",
+        "UniLIP Image Reconstruction Equation (equation)"
+      ],
+      [
+        "Rombach Et Al.",
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)"
+      ],
+      [
+        "Understanding And Generation Integration",
+        "UniLIP Series"
+      ],
+      [
+        "Empty Formatting Artifact on Page 10 (discarded)",
+        "OCR Processing"
+      ],
+      [
+        "Model Mechanics",
+        "manuscript_status_watermark (discarded)"
+      ],
+      [
+        "Figure 10",
+        "UniLIP"
+      ],
+      [
+        "Machine Learning Research",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "MSE",
+        "Understanding"
+      ],
+      [
+        "Grassy Area",
+        "Red Motorcycle"
+      ],
+      [
+        "Taoist Emblems of Balance and Harmony (image)",
+        "Third Emblem"
+      ],
+      [
+        "Bunk Bed Themed Room Designs (image collage)",
+        "Interior Design Concept"
+      ],
+      [
+        "Ablation Study of Image Tokenizers for Reference and Target Images (table)",
+        "Research Conclusion"
+      ],
+      [
+        "Discarded Content",
+        "Page Index"
+      ],
+      [
+        "Page 8",
+        "Preprint. Under Review."
+      ],
+      [
+        "Deterministic Reconstruction",
+        "Stage 1 Reconstruction Loss (equation)"
+      ],
+      [
+        "Halloween-Themed Visual Narrative (image)",
+        "Panel 3"
+      ],
+      [
+        "MetaQuery-B",
+        "Pan et al."
+      ],
+      [
+        "Podell et al.",
+        "Table 4: Evaluation of text-to-image generation ability on GenEval and WISE benchmark (table)"
+      ],
+      [
+        "Academic Document",
+        "Preprint. Under Review."
+      ],
+      [
+        "Panel 3",
+        "Visual Style"
+      ],
+      [
+        "Section C.2",
+        "Table 10"
+      ],
+      [
+        "Preprint. Under Review.",
+        "Show-O"
+      ],
+      [
+        "Bunk Bed",
+        "Vibrant Playful Bunk Bed"
+      ],
+      [
+        "Training Stage 3",
+        "UniLIP"
+      ],
+      [
+        "ICEdit",
+        "ImgEdit Benchmark Performance Comparison (table)"
+      ],
+      [
+        "Figure 6",
+        "Subplot (a)"
+      ],
+      [
+        "Discarded Content Analysis",
+        "Numeric Character 7"
+      ],
+      [
+        "Introduction Section",
+        "spurious_page_number_artifact (discarded)"
+      ],
+      [
+        "Distillation Loss",
+        "UniLIP"
+      ],
+      [
+        "UniLIP Architecture",
+        "manuscript_status_watermark (discarded)"
+      ],
+      [
+        "Manuscript Submission System",
+        "Preprint. Under Review."
+      ],
+      [
+        "CLIP Encoder",
+        "UniLIP Encoder"
+      ],
+      [
+        "Discarded Content",
+        "Page 3"
+      ],
+      [
+        "Diffusion Modeling",
+        "Multimodal AI"
+      ],
+      [
+        "Discarded Content",
+        "OCR Post-Processing"
+      ],
+      [
+        "Image Composition",
+        "Tiger Cub"
+      ],
+      [
+        "Quantization Method",
+        "Semantic Degradation"
+      ],
+      [
+        "Composite Loss Function",
+        "UniLIP Stage 2 Self-Distillation Loss (equation)"
+      ],
+      [
+        "Team",
+        "Visual Understanding Performance Comparison (table)"
+      ],
+      [
+        "ImgEdit Benchmark Performance Comparison (table)",
+        "OpenAI"
+      ],
+      [
+        "Suburban Area",
+        "Yellow School Buses Collage (image)"
+      ],
+      [
+        "MMBench",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Efficiency",
+        "UniLIP"
+      ],
+      [
+        "Knowledge Retrieval System",
+        "discarded_page_number_2 (discarded)"
+      ],
+      [
+        "False Indexing",
+        "Knowledge Retrieval System"
+      ],
+      [
+        "Inference Steps",
+        "Table 9"
+      ],
+      [
+        "Ablation Study",
+        "Training Stage Ablation Study for UniLIP (table)"
+      ],
+      [
+        "Bunk Bed",
+        "Bunk Bed Themed Room Designs (image collage)"
+      ],
+      [
+        "Visual Understanding Performance Comparison (table)",
+        "Wang et al."
+      ],
+      [
+        "Document Provenance",
+        "Preprint. Under Review."
+      ],
+      [
+        "Overcast Sky",
+        "Serene Landscape"
+      ],
+      [
+        "Ablation Study of Image Tokenizers for Reference and Target Images (table)",
+        "GenEval"
+      ],
+      [
+        "Crust",
+        "Frozen Clip"
+      ],
+      [
+        "Figure 7 - Qualitative Comparison of Image Reconstruction (image)",
+        "Horses"
+      ],
+      [
+        "Table 9",
+        "Table 9: Inference latency (s) comparison (table)"
+      ],
+      [
+        "Credibility Assessment",
+        "preprint_status_notification (discarded)"
+      ],
+      [
+        "Downsampling Ratio",
+        "UniLIP"
+      ],
+      [
+        "Glass Cube",
+        "Visual Narrative"
+      ],
+      [
+        "Reconstruction Loss",
+        "Stage 1"
+      ],
+      [
+        "Self-Distillation",
+        "UniLIP"
+      ],
+      [
+        "Procedural Artifact",
+        "discarded_page_number_artifact_18 (discarded)"
+      ],
+      [
+        "BLIP3-O-4B",
+        "Table_13_WISE_Knowledge_Reasoning_Comparison (table)"
+      ],
+      [
+        "Urban Area",
+        "Yellow School Bus"
+      ],
+      [
+        "Overall Score",
+        "UniLIP-3B"
+      ],
+      [
+        "Figure 9",
+        "Image Panorama"
+      ],
+      [
+        "Discarded Content",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Grassy Area",
+        "Red Motorcycle on Concrete Surface (image)"
+      ],
+      [
+        "Knowledge Distillation",
+        "Teacher Model"
+      ],
+      [
+        "Chen et al.",
+        "Visual Understanding Performance Comparison (table)"
+      ],
+      [
+        "Male Singer",
+        "Microphone"
+      ],
+      [
+        "Discarded Content",
+        "Generative Prompts"
+      ],
+      [
+        "Inference Steps",
+        "Table 9: Inference latency (s) comparison (table)"
+      ],
+      [
+        "ImgEdit Benchmark Performance Comparison (table)",
+        "Wu Et Al."
+      ],
+      [
+        "Fruit-Infused Energy Drink Collage (image)",
+        "Image Collage"
+      ],
+      [
+        "MetaMorph",
+        "Visual Understanding Performance Comparison (table)"
+      ],
+      [
+        "Red Stop Sign",
+        "Stop Sign"
+      ],
+      [
+        "Discarded Content",
+        "Numeric String"
+      ],
+      [
+        "Overall Score",
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)"
+      ],
+      [
+        "Document Formatting",
+        "Numeric Character 9"
+      ],
+      [
+        "Bounding Box",
+        "Empty Formatting Artifact on Page 10 (discarded)"
+      ],
+      [
+        "Page 19",
+        "discarded_preprint_notice (discarded)"
+      ],
+      [
+        "Discarded Content",
+        "Layout Finalization"
+      ],
+      [
+        "Chemistry Knowledge",
+        "UniLIP-3B"
+      ],
+      [
+        "Discarded Content",
+        "Layout-Level Noise"
+      ],
+      [
+        "Empty Formatting Artifact on Page 10 (discarded)",
+        "Formatting Residue"
+      ],
+      [
+        "Original CLIP Features",
+        "Self Distillation"
+      ],
+      [
+        "PDF-to-Text Conversion",
+        "discarded_section_number_3 (discarded)"
+      ],
+      [
+        "Generative Ai",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Footnote Marker",
+        "discarded_citation_marker_12 (discarded)"
+      ],
+      [
+        "PDF Generation",
+        "orphaned_page_marker_5 (discarded)"
+      ],
+      [
+        "Ablation Study of Reconstruction Training Strategies in UniLIP (table)",
+        "MMVP"
+      ],
+      [
+        "PDF Parsing",
+        "empty_layout_artifact_on_page_14 (discarded)"
+      ],
+      [
+        "Discarded Content",
+        "manuscript_status_watermark (discarded)"
+      ],
+      [
+        "Provenance Tracking",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Skateboarding Action Series (image)",
+        "White Sneakers"
+      ],
+      [
+        "GenEval",
+        "UniLIP Framework"
+      ],
+      [
+        "Instructblip",
+        "Vision-Language Models"
+      ],
+      [
+        "Pixel Decoder",
+        "Projection Layer"
+      ],
+      [
+        "Discarded Content",
+        "Page 0"
+      ],
+      [
+        "Image Composition",
+        "Tiger Cub Glass Cube Series (image)"
+      ],
+      [
+        "Discarded Content Analysis",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Section C.3",
+        "Table 11: Ablation of Distillation Loss Types and Weights in UniLIP (table)"
+      ],
+      [
+        "Emu3-Gen",
+        "Table 4: Evaluation of text-to-image generation ability on GenEval and WISE benchmark (table)"
+      ],
+      [
+        "Document Layout Parsing Error",
+        "OCR Pipeline"
+      ],
+      [
+        "Publication Status",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Wildlife Composition (image)",
+        "Wolf"
+      ],
+      [
+        "Qualitative Results of Image Generation and Editing (image)",
+        "Two Green Dinosaurs Hatching From Eggs"
+      ],
+      [
+        "CVPR",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "References Section",
+        "preprint_status_note (discarded)"
+      ],
+      [
+        "Mathematical Equation Analysis",
+        "Stage 1 Reconstruction Loss (equation)"
+      ],
+      [
+        "Discarded Content",
+        "Knowledge Retrieval Systems"
+      ],
+      [
+        "Deng et al.",
+        "Table_13_WISE_Knowledge_Reasoning_Comparison (table)"
+      ],
+      [
+        "Counting",
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)"
+      ],
+      [
+        "Empty Formatting Artifact on Page 10 (discarded)",
+        "Scholarly Narrative"
+      ],
+      [
+        "MetaQuery-XL",
+        "Overall Score"
+      ],
+      [
+        "Citation Trail",
+        "Discarded Content"
+      ],
+      [
+        "Page Index",
+        "discarded_page_number_artifact_18 (discarded)"
+      ],
+      [
+        "MetaQuery-XL",
+        "Table_13_WISE_Knowledge_Reasoning_Comparison (table)"
+      ],
+      [
+        "Han et al.",
+        "Table 4: Evaluation of text-to-image generation ability on GenEval and WISE benchmark (table)"
+      ],
+      [
+        "Bunk Bed",
+        "Cozy Rustic Bunk Bed"
+      ],
+      [
+        "Labs",
+        "Table_13_WISE_Knowledge_Reasoning_Comparison (table)"
+      ],
+      [
+        "Image Composition",
+        "Visual Analysis"
+      ],
+      [
+        "Two Obj.",
+        "UniLIP-3B"
+      ],
+      [
+        "Discarded Content Analysis",
+        "PDF Parsing Workflow"
+      ],
+      [
+        "Pineapple",
+        "Sunglasses"
+      ],
+      [
+        "Image Editing",
+        "Person With Clean Face"
+      ],
+      [
+        "Page 19",
+        "Preprint. Under Review."
+      ],
+      [
+        "Beverage Presentation",
+        "Image Collage"
+      ],
+      [
+        "Composite Loss Function",
+        "Learned Perceptual Image Patch Similarity"
+      ],
+      [
+        "Emu3-Gen",
+        "Wang et al."
+      ],
+      [
+        "OpenUni",
+        "Overall Score"
+      ],
+      [
+        "DC-AE-f32c32",
+        "Research Paper"
+      ],
+      [
+        "Page 3",
+        "empty_citation_marker_discarded (discarded)"
+      ],
+      [
+        "Frozen CLIP",
+        "Image Reconstruction"
+      ],
+      [
+        "Ablation Study of Dual-Condition Architecture in UniLIP-1B (table)",
+        "UniLIP-1B"
+      ],
+      [
+        "Multimodal Learning",
+        "discarded_citation_marker_12 (discarded)"
+      ],
+      [
+        "Emu3-Gen",
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)"
+      ],
+      [
+        "GenEval Benchmark",
+        "Table 12"
+      ],
+      [
+        "Table 12",
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)"
+      ],
+      [
+        "Ablation Study of Reconstruction Training Strategies in UniLIP (table)",
+        "Lr Decay"
+      ],
+      [
+        "Two-Stage Training",
+        "UniLIP"
+      ],
+      [
+        "Vision-Language Models",
+        "discarded_citation_marker_12 (discarded)"
+      ],
+      [
+        "Distillation Loss",
+        "Figure 6"
+      ],
+      [
+        "Pixel-Wise Loss L_MSE",
+        "UniLIP Image Reconstruction Equation (equation)"
+      ],
+      [
+        "Manuscript Processing System",
+        "Preprint. Under Review."
+      ],
+      [
+        "Table_13_WISE_Knowledge_Reasoning_Comparison (table)",
+        "Und. And Gen. Models"
+      ],
+      [
+        "Pineapple Wearing Goggles In Vehicle",
+        "Qualitative Results of Image Generation and Editing (image)"
+      ],
+      [
+        "Discarded Content Analysis",
+        "Knowledge Retrieval Systems"
+      ],
+      [
+        "CLIP-Based Reconstruction Methods Comparison (scientific diagram)",
+        "VQ Module"
+      ],
+      [
+        "Introduction Section",
+        "left-margin layout artifact (discarded)"
+      ],
+      [
+        "Pixel-Wise Loss L_MSE",
+        "UniLIP"
+      ],
+      [
+        "Document Processing Pipeline",
+        "Numeric Character 7"
+      ],
+      [
+        "Child Playing With Dough",
+        "Image Reconstruction"
+      ],
+      [
+        "Car",
+        "Panel 2"
+      ],
+      [
+        "Podell Et Al.",
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)"
+      ],
+      [
+        "Perceptual Loss",
+        "UniLIP Image Reconstruction Equation (equation)"
+      ],
+      [
+        "Discarded Content",
+        "Image Manipulation Directives"
+      ],
+      [
+        "CLIP",
+        "UniLIP"
+      ],
+      [
+        "Feature Preservation Strategy",
+        "UniLIP"
+      ],
+      [
+        "Metadata Artifact",
+        "discarded_preprint_notice (discarded)"
+      ],
+      [
+        "Discarded Content Analysis",
+        "Ethical Use Of LLMs"
+      ],
+      [
+        "Peer Review",
+        "Research Paper"
+      ],
+      [
+        "Loss Function",
+        "UniLIP"
+      ],
+      [
+        "Contributions List",
+        "Discarded Content"
+      ],
+      [
+        "Natural Lighting",
+        "Red Motorcycle"
+      ],
+      [
+        "Multimodal AI Research",
+        "preprint_status_notification (discarded)"
+      ],
+      [
+        "UniLIP Image Reconstruction Equation (equation)",
+        "Upsampling"
+      ],
+      [
+        "Document Processing Pipeline",
+        "orphaned_page_number_7 (discarded)"
+      ],
+      [
+        "Qu et al.",
+        "Visual Understanding Performance Comparison (table)"
+      ],
+      [
+        "DualViTok",
+        "Table 2"
+      ],
+      [
+        "Under Review",
+        "preprint_status_notification (discarded)"
+      ],
+      [
+        "Document Status",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Stage 1",
+        "UniLIP Framework"
+      ],
+      [
+        "Knowledge Retrieval System",
+        "Preprint. Under Review."
+      ],
+      [
+        "Image Reconstruction",
+        "Multimodal Understanding"
+      ],
+      [
+        "Multimodal Models",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "MMBench",
+        "UniLIP Framework"
+      ],
+      [
+        "Soft Lighting",
+        "Vibrant Colors"
+      ],
+      [
+        "Image Editing",
+        "Stage Two Composite Loss Function (equation)"
+      ],
+      [
+        "Document Maturity",
+        "Metadata Note"
+      ],
+      [
+        "Ethical Use Of LLMs",
+        "discarded_page_number_artifact_17 (discarded)"
+      ],
+      [
+        "Pan et al.",
+        "Visual Understanding Performance Comparison (table)"
+      ],
+      [
+        "UniLIP Encoder",
+        "WISE"
+      ],
+      [
+        "Academic Document",
+        "Image Manipulation Instructions"
+      ],
+      [
+        "Cultural Studies",
+        "Fourth Emblem"
+      ],
+      [
+        "ESEELINI",
+        "Fruit-Infused Energy Drink Collage (image)"
+      ],
+      [
+        "Dual-Condition Architecture for Image Editing (diagram)",
+        "Text Tokenizer"
+      ],
+      [
+        "Lush Greenery With Water",
+        "Wildlife Composition (image)"
+      ],
+      [
+        "AI2D",
+        "Visual Understanding Performance Comparison (table)"
+      ],
+      [
+        "ICEdit",
+        "ImgEdit Benchmark"
+      ],
+      [
+        "Preprint. Under Review.",
+        "UniLIP"
+      ],
+      [
+        "Discarded Content",
+        "Pan et al."
+      ],
+      [
+        "Neutral Gradient Background",
+        "Taoist Emblems of Balance and Harmony (image)"
+      ],
+      [
+        "Pixel Decoder",
+        "Stage 1"
+      ],
+      [
+        "Colorful Wildflowers",
+        "Serene Nature Scene"
+      ],
+      [
+        "Discarded Content",
+        "page_number_13_marker (discarded)"
+      ],
+      [
+        "Ablation Study of Reconstruction Training Strategies in UniLIP (table)",
+        "Two Stage"
+      ],
+      [
+        "Table 11: Ablation of Distillation Loss Types and Weights in UniLIP (table)",
+        "TokenFlow"
+      ],
+      [
+        "BAGEL",
+        "Visual Understanding Performance Comparison (table)"
+      ],
+      [
+        "Qualitative Comparisons",
+        "discarded_page_number_artifact_17 (discarded)"
+      ],
+      [
+        "Peer Review",
+        "manuscript_status_header (discarded)"
+      ],
+      [
+        "Image Caption",
+        "discarded_page_number_artifact_18 (discarded)"
+      ],
+      [
+        "Ablation Study of Image Tokenizers for Reference and Target Images (table)",
+        "Reference Image Encoder"
+      ],
+      [
+        "Mist Or Low-Hanging Clouds",
+        "Mountain Range"
+      ],
+      [
+        "Emu2",
+        "Sun Et Al."
+      ],
+      [
+        "CLIP Encoder",
+        "Pixel Decoder"
+      ],
+      [
+        "Preprint Under Review",
+        "References"
+      ],
+      [
+        "Discarded Content",
+        "Formatting Residue"
+      ],
+      [
+        "Discarded Content",
+        "Preprint"
+      ],
+      [
+        "CLIP",
+        "UniLIP Stage 2 Self-Distillation Loss (equation)"
+      ],
+      [
+        "Ablation Study Markers",
+        "empty_layout_artifact_on_page_14 (discarded)"
+      ],
+      [
+        "Deep Learning Architecture",
+        "UniLIP Image Reconstruction Equation (equation)"
+      ],
+      [
+        "Esser et al.",
+        "Table_13_WISE_Knowledge_Reasoning_Comparison (table)"
+      ],
+      [
+        "WISE",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Ge et al.",
+        "Visual Understanding Performance Comparison (table)"
+      ],
+      [
+        "Numeric Character 7",
+        "Page 6"
+      ],
+      [
+        "Bounding Box",
+        "manuscript_status_header (discarded)"
+      ],
+      [
+        "Discarded Content",
+        "Document Provenance"
+      ],
+      [
+        "Research Paper",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Deng Et Al.",
+        "ImgEdit Benchmark Performance Comparison (table)"
+      ],
+      [
+        "NeurIPS",
+        "Research Paper"
+      ],
+      [
+        "Typographic Artifact",
+        "discarded_page_number_artifact_18 (discarded)"
+      ],
+      [
+        "Bounding Box",
+        "discarded_page_number_or_label_6 (discarded)"
+      ],
+      [
+        "Bunk Bed Themed Room Designs (image collage)",
+        "Minimalist Modern Bunk Bed"
+      ],
+      [
+        "ILLUME+",
+        "Table 4: Evaluation of text-to-image generation ability on GenEval and WISE benchmark (table)"
+      ],
+      [
+        "MagicBrush",
+        "Zhang Et Al."
+      ],
+      [
+        "Discarded Content",
+        "Page 4"
+      ],
+      [
+        "Full-Body Shot",
+        "Skateboarder"
+      ],
+      [
+        "Man",
+        "Panel 1"
+      ],
+      [
+        "Composite Image",
+        "Natural Lighting"
+      ],
+      [
+        "Generative AI",
+        "Reference List"
+      ],
+      [
+        "Natural Lighting",
+        "Red Motorcycle on Concrete Surface (image)"
+      ],
+      [
+        "Revision Process",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Figure 10",
+        "preprint_status_notice_page20 (discarded)"
+      ],
+      [
+        "Knowledge Retrieval",
+        "Structured Data Pipeline"
+      ],
+      [
+        "Autumn Forest Panorama (image)",
+        "Autumnal Forest Scene"
+      ],
+      [
+        "Halloween Theme",
+        "Pumpkin Lantern"
+      ],
+      [
+        "Color Attri.",
+        "OpenUni-L"
+      ],
+      [
+        "MetaQuery-B",
+        "Table_13_WISE_Knowledge_Reasoning_Comparison (table)"
+      ],
+      [
+        "Elephant Surrounded By Yellow Flowers",
+        "Image Generation"
+      ],
+      [
+        "MMBench",
+        "Table 11: Ablation of Distillation Loss Types and Weights in UniLIP (table)"
+      ],
+      [
+        "Discarded Content",
+        "Scholarly Narrative"
+      ],
+      [
+        "Discarded Content",
+        "Layout Segmentation Accuracy"
+      ],
+      [
+        "BAGEL",
+        "Deng et al."
+      ],
+      [
+        "Page 7",
+        "page_transition_artifact_8 (discarded)"
+      ],
+      [
+        "First Painting",
+        "Five Abstract Paintings (image)"
+      ],
+      [
+        "Discarded Content Analysis",
+        "Preprint"
+      ],
+      [
+        "CLIP-Based Reconstruction Methods Comparison (scientific diagram)",
+        "Diffusion Transformer"
+      ],
+      [
+        "Diffusion Decoder Method",
+        "Diffusion Transformer"
+      ],
+      [
+        "UniLIP",
+        "UniLIP Image Reconstruction Equation (equation)"
+      ],
+      [
+        "Data Curation",
+        "empty_layout_artifact_on_page_14 (discarded)"
+      ],
+      [
+        "Discarded Content Analysis",
+        "Document Provenance"
+      ],
+      [
+        "MMB",
+        "Visual Understanding Performance Comparison (table)"
+      ],
+      [
+        "Content Flow",
+        "Knowledge Retrieval System"
+      ],
+      [
+        "ILLUME+",
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)"
+      ],
+      [
+        "Discarded Content",
+        "Image-Editing Directives"
+      ],
+      [
+        "Discarded Content",
+        "Image Modification Instructions"
+      ],
+      [
+        "Self-Distillation Constraint",
+        "UniLIP Stage 2 Self-Distillation Loss (equation)"
+      ],
+      [
+        "Image Modification Instructions",
+        "discarded_instruction_fragment_page19 (discarded)"
+      ],
+      [
+        "BAGEL",
+        "ImgEdit Benchmark Performance Comparison (table)"
+      ],
+      [
+        "Image Generation",
+        "Minimalist Text Image With 'Moment'"
+      ],
+      [
+        "Janus-Pro-7B",
+        "Table_13_WISE_Knowledge_Reasoning_Comparison (table)"
+      ],
+      [
+        "Dragon-to-Cat Visual Comparison (image)",
+        "Gray Tabby Cat"
+      ],
+      [
+        "Page 11",
+        "Preprint. Under Review."
+      ],
+      [
+        "Self-Distillation Approach",
+        "Visual Understanding Performance Comparison (table)"
+      ],
+      [
+        "UniLIP-1B",
+        "WISE"
+      ],
+      [
+        "Image Of Philosophical Emblems",
+        "Taoist Emblems of Balance and Harmony (image)"
+      ],
+      [
+        "Knowledge Retrieval Systems",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Numeric Character 3",
+        "Section Method"
+      ],
+      [
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)",
+        "Text-To-Image Generation"
+      ],
+      [
+        "Knowledge Distillation",
+        "Loss Function"
+      ],
+      [
+        "Loss Function",
+        "Mean Squared Error Loss"
+      ],
+      [
+        "ImgEdit Benchmark",
+        "OmniGen2"
+      ],
+      [
+        "Query Embedding",
+        "WISE"
+      ],
+      [
+        "Forensic Document Analysis",
+        "OCR Parsing Strategy"
+      ],
+      [
+        "Content Fragment",
+        "empty_positional_discarded_fragment_p15 (discarded)"
+      ],
+      [
+        "Bounding Box",
+        "Numeric Character 7"
+      ],
+      [
+        "Black Beanie",
+        "Skateboarding Action Series (image)"
+      ],
+      [
+        "UniLIP Framework",
+        "manuscript_status_notice (discarded)"
+      ],
+      [
+        "Generative Vision Systems",
+        "Preprint. Under Review."
+      ],
+      [
+        "Dual-Condition Architecture",
+        "UniLIP-1B"
+      ],
+      [
+        "Discarded Content Analysis",
+        "orphaned_page_number_9 (discarded)"
+      ],
+      [
+        "Table 4: Evaluation of text-to-image generation ability on GenEval and WISE benchmark (table)",
+        "Xie et al."
+      ],
+      [
+        "SDv2.1",
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)"
+      ],
+      [
+        "Dog Wearing Goggles In Vehicle",
+        "Image Editing"
+      ],
+      [
+        "Composite Artwork",
+        "Pastoral Painting Style"
+      ],
+      [
+        "Discarded Content",
+        "page_transition_artifact_8 (discarded)"
+      ],
+      [
+        "Numeric Character 9",
+        "Page 8"
+      ],
+      [
+        "Cake Imagery",
+        "Unilip"
+      ],
+      [
+        "Pagination Formatting",
+        "Typographic Artifact"
+      ],
+      [
+        "Discarded Content",
+        "preprint_status_notification (discarded)"
+      ],
+      [
+        "Document Flow",
+        "discarded_page_number_indicator_19 (discarded)"
+      ],
+      [
+        "Ablation Study of Image Tokenizers for Reference and Target Images (table)",
+        "Target Image Encoder"
+      ],
+      [
+        "Ablation Study",
+        "UniLIP"
+      ],
+      [
+        "Pan et al.",
+        "empty_citation_marker_discarded (discarded)"
+      ],
+      [
+        "Bounding Box",
+        "Spatially Localized Segment"
+      ],
+      [
+        "CLIP-Based Reconstruction Methods Comparison (scientific diagram)",
+        "DiT Module"
+      ],
+      [
+        "Emu3-Gen-8B",
+        "Wang et al."
+      ],
+      [
+        "Chen et al.",
+        "Janus-Pro"
+      ],
+      [
+        "Table_13_WISE_Knowledge_Reasoning_Comparison (table)",
+        "Time Knowledge"
+      ],
+      [
+        "VILA-U",
+        "Wu et al."
+      ],
+      [
+        "Multimodal Documents",
+        "discarded_instruction_fragment_page19 (discarded)"
+      ],
+      [
+        "Metadata Annotation",
+        "Preprint"
+      ],
+      [
+        "Ge Et Al.",
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)"
+      ],
+      [
+        "Table 10",
+        "Training Stage Ablation Study for UniLIP (table)"
+      ],
+      [
+        "Layout Analysis",
+        "page_number_13_marker (discarded)"
+      ],
+      [
+        "Colorful Wildflowers",
+        "Whimsical Feline Garden Series (illustrative digital art)"
+      ],
+      [
+        "InternVL3",
+        "Visual Understanding Performance Comparison (table)"
+      ],
+      [
+        "Decorated Cake",
+        "UniLIP Reconstruction Training Diagram (image)"
+      ],
+      [
+        "MetaQuery-B",
+        "Table 4: Evaluation of text-to-image generation ability on GenEval and WISE benchmark (table)"
+      ],
+      [
+        "Emu3-Gen-8B",
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)"
+      ],
+      [
+        "GenEval Benchmark",
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)"
+      ],
+      [
+        "Urban Area",
+        "Yellow School Buses Collage (image)"
+      ],
+      [
+        "Discarded Content",
+        "discarded_page_number_indicator_19 (discarded)"
+      ],
+      [
+        "Resolution",
+        "Table 9"
+      ],
+      [
+        "Minimalist Text Image With 'Moment'",
+        "Qualitative Results of Image Generation and Editing (image)"
+      ],
+      [
+        "Horses",
+        "Image Reconstruction"
+      ],
+      [
+        "Mountain Forest Cabin Landscape (image)",
+        "Wooden Cabin"
+      ],
+      [
+        "Discarded Content Analysis",
+        "UniLIP Ablation Studies"
+      ],
+      [
+        "Bunk Bed Themed Room Designs (image collage)",
+        "Vibrant Playful Bunk Bed"
+      ],
+      [
+        "Red Dragon",
+        "Visual Comparison"
+      ],
+      [
+        "Empty_discarded_annotation_marker_page_21 (discarded)",
+        "Page 21"
+      ],
+      [
+        "ImgEdit Benchmark Performance Comparison (table)",
+        "Zhao Et Al."
+      ],
+      [
+        "Editing Instruction",
+        "Text Tokenizer"
+      ],
+      [
+        "DiT",
+        "MLLM"
+      ],
+      [
+        "Academic Preprint",
+        "UniLIP"
+      ],
+      [
+        "Pan Et Al.",
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)"
+      ],
+      [
+        "Discarded Content Analysis",
+        "page_transition_artifact_8 (discarded)"
+      ],
+      [
+        "Discarded Content",
+        "Page Number Artifact"
+      ],
+      [
+        "ImgEdit Benchmark Performance Comparison (table)",
+        "MLLM"
+      ],
+      [
+        "Discarded Content Analysis",
+        "preprint_status_notification (discarded)"
+      ],
+      [
+        "Red T-Shirt",
+        "Skateboarding Action Series (image)"
+      ],
+      [
+        "Generative Prompt",
+        "discarded_page_number_artifact_18 (discarded)"
+      ],
+      [
+        "MMVP",
+        "Visual Understanding Performance Comparison (table)"
+      ],
+      [
+        "Bus Parking Lot",
+        "Yellow School Bus"
+      ],
+      [
+        "MetaQuery-B",
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)"
+      ],
+      [
+        "Discarded Content",
+        "Multimodal Documents"
+      ],
+      [
+        "Discarded Content",
+        "Table 5"
+      ],
+      [
+        "Skateboarding Action Series (image)",
+        "Skateboarding Culture"
+      ],
+      [
+        "Peer Review",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "FLUX.1-Dev",
+        "Table_13_WISE_Knowledge_Reasoning_Comparison (table)"
+      ],
+      [
+        "MMVP",
+        "Reconstruction Training Loss and Performance Curves (scientific figure)"
+      ],
+      [
+        "Discarded Content",
+        "discarded_page_number_2 (discarded)"
+      ],
+      [
+        "Discarded Content",
+        "Page 19"
+      ],
+      [
+        "SSIM",
+        "UniLIP"
+      ],
+      [
+        "Anthropomorphic Toast Holding Jam Jar",
+        "Qualitative Results of Image Generation and Editing (image)"
+      ],
+      [
+        "Bounding Box",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Harmon-1.5B",
+        "Table 9: Inference latency (s) comparison (table)"
+      ],
+      [
+        "Digital Clock Display",
+        "Image Reconstruction"
+      ],
+      [
+        "Reconstruction Loss",
+        "UniLIP"
+      ],
+      [
+        "Academic Document",
+        "preprint_status_notice_page20 (discarded)"
+      ],
+      [
+        "Analysis",
+        "Discarded Content"
+      ],
+      [
+        "Pagination Marker",
+        "page_number_13_marker (discarded)"
+      ],
+      [
+        "Equation",
+        "Stage 1 Reconstruction Loss (equation)"
+      ],
+      [
+        "Multimodal Understanding",
+        "Self-Distillation"
+      ],
+      [
+        "UniLIP",
+        "orphaned_page_number_7 (discarded)"
+      ],
+      [
+        "Liu Et Al.",
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)"
+      ],
+      [
+        "Discarded Content Analysis",
+        "Research Reproducibility"
+      ],
+      [
+        "Anthropomorphic Toast Holding Jam Jar",
+        "Image Generation"
+      ],
+      [
+        "Formatting Artifact",
+        "Spatially Localized Segment"
+      ],
+      [
+        "Image Of Philosophical Emblems",
+        "Neutral Gradient Background"
+      ],
+      [
+        "Credibility Assessment",
+        "Knowledge Retrieval"
+      ],
+      [
+        "Provenance Tracking",
+        "discarded_page_number_2 (discarded)"
+      ],
+      [
+        "Image Composition",
+        "Visual Narrative"
+      ],
+      [
+        "Pan et al.",
+        "Table 4: Evaluation of text-to-image generation ability on GenEval and WISE benchmark (table)"
+      ],
+      [
+        "OpenUni-B",
+        "Table 4: Evaluation of text-to-image generation ability on GenEval and WISE benchmark (table)"
+      ],
+      [
+        "Metadata Annotation",
+        "preprint_status_notification (discarded)"
+      ],
+      [
+        "Color Attri.",
+        "SDv2.1"
+      ],
+      [
+        "Reconstruction",
+        "Table 11: Ablation of Distillation Loss Types and Weights in UniLIP (table)"
+      ],
+      [
+        "Deng Et Al.",
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)"
+      ],
+      [
+        "Bounding Box",
+        "preprint_status_note (discarded)"
+      ],
+      [
+        "Cheetah",
+        "Composite Animal Image"
+      ],
+      [
+        "Discarded Content",
+        "Page 11"
+      ],
+      [
+        "Perceptual Loss L_LPIPS",
+        "UniLIP Image Reconstruction Equation (equation)"
+      ],
+      [
+        "DC-AE",
+        "Figure 7 - Qualitative Comparison of Image Reconstruction (image)"
+      ],
+      [
+        "Halloween Theme",
+        "Young Witch"
+      ],
+      [
+        "Distillation Loss",
+        "Table 11: Ablation of Distillation Loss Types and Weights in UniLIP (table)"
+      ],
+      [
+        "Discarded_Metadata_Slot_Page20 (discarded)",
+        "Image Manipulation Directives"
+      ],
+      [
+        "Dark Jeans",
+        "Skateboarding Action Series (image)"
+      ],
+      [
+        "NeurIPS",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Creative Prompt Sequence",
+        "Discarded Content"
+      ],
+      [
+        "Dragon-to-Cat Visual Comparison (image)",
+        "Witch's Magic Wand"
+      ],
+      [
+        "arXiv",
+        "manuscript_status_notice (discarded)"
+      ],
+      [
+        "Perceptual Loss L_LPIPS",
+        "UniLIP"
+      ],
+      [
+        "Discarded Content",
+        "discarded_citation_marker_12 (discarded)"
+      ],
+      [
+        "Numeric Character 9",
+        "orphaned_page_number_9 (discarded)"
+      ],
+      [
+        "GenEval",
+        "Target Image Encoder"
+      ],
+      [
+        "Emu2",
+        "Figure 7 - Qualitative Comparison of Image Reconstruction (image)"
+      ],
+      [
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)",
+        "Xie Et Al."
+      ],
+      [
+        "Concrete Surface",
+        "Red Motorcycle"
+      ],
+      [
+        "Numeric String",
+        "orphaned_citation_marker_14 (discarded)"
+      ],
+      [
+        "Metadata Note",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "OpenUni-L",
+        "Wu et al."
+      ],
+      [
+        "OpenUni-B",
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)"
+      ],
+      [
+        "Contemporary Art Movements",
+        "Fifth Painting"
+      ],
+      [
+        "CLIP-based Reconstruction Performance Comparison (table)",
+        "Sun Et Al."
+      ],
+      [
+        "Lush Green Forest",
+        "Tiger Cub"
+      ],
+      [
+        "Preprint. Under Review.",
+        "manuscript_status_notice (discarded)"
+      ],
+      [
+        "Bunk Bed Themed Room Designs (image collage)",
+        "Cozy Rustic Bunk Bed"
+      ],
+      [
+        "CLIP Encoder",
+        "UniLIP Reconstruction Training Diagram (image)"
+      ],
+      [
+        "Reconstruction Training Loss and Performance Curves (scientific figure)",
+        "UniLIP"
+      ],
+      [
+        "Latent Representation",
+        "UniLIP Image Reconstruction Equation (equation)"
+      ],
+      [
+        "BAGEL",
+        "ImgEdit Benchmark"
+      ],
+      [
+        "UniLIP",
+        "UniLIP Reconstruction Training Diagram (image)"
+      ],
+      [
+        "Generative Ai",
+        "discarded_citation_marker_12 (discarded)"
+      ],
+      [
+        "Section 4",
+        "orphaned_page_marker_5 (discarded)"
+      ],
+      [
+        "Chameleon",
+        "Understanding And Generation Models"
+      ],
+      [
+        "Knowledge Retrieval System",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Pineapple",
+        "Red Object"
+      ],
+      [
+        "Brooks Et Al.",
+        "Instruct-P2P"
+      ],
+      [
+        "PSNR",
+        "UniLIP"
+      ],
+      [
+        "Discarded Content Analysis",
+        "Layout Refinement"
+      ],
+      [
+        "Anthropomorphic Pineapple Drivers (image)",
+        "Vehicle"
+      ],
+      [
+        "Multi-Objective Optimization",
+        "UniLIP Stage 2 Self-Distillation Loss (equation)"
+      ],
+      [
+        "Numeric Character 7",
+        "Performance Metrics"
+      ],
+      [
+        "GPT-4o",
+        "ImgEdit Benchmark Performance Comparison (table)"
+      ],
+      [
+        "Autumnal Forest Scene",
+        "Trees"
+      ],
+      [
+        "CLIP-Based Reconstruction Methods Comparison (scientific diagram)",
+        "Inconsistent Reconstruction"
+      ],
+      [
+        "Dragon-to-Cat Visual Comparison (image)",
+        "Red Dragon"
+      ],
+      [
+        "Numeric Character 7",
+        "Training Regimen"
+      ],
+      [
+        "Layout Analysis",
+        "discarded_page_number_2 (discarded)"
+      ],
+      [
+        "Bounding Box",
+        "empty_discarded_segment_page9_marker (discarded)"
+      ],
+      [
+        "Fresh Fruit Garnish",
+        "Fruit-Infused Energy Drink Collage (image)"
+      ],
+      [
+        "Neural Rendering",
+        "UniLIP"
+      ],
+      [
+        "Dual-Condition Architecture",
+        "UniLIP"
+      ],
+      [
+        "AI2D",
+        "UniLIP"
+      ],
+      [
+        "OpenUni-L",
+        "Table 4: Evaluation of text-to-image generation ability on GenEval and WISE benchmark (table)"
+      ],
+      [
+        "Pastoral Painting Style",
+        "Whimsical Feline Garden Series (illustrative digital art)"
+      ],
+      [
+        "Discarded Content Analysis",
+        "discarded_preprint_notice (discarded)"
+      ],
+      [
+        "Discarded Content",
+        "preprint_status_disclaimer_page_18 (discarded)"
+      ],
+      [
+        "Dual-Condition Architecture for Image Editing (diagram)",
+        "UniLIP"
+      ],
+      [
+        "Reconstructed Image",
+        "UniLIP Image Reconstruction Equation (equation)"
+      ],
+      [
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)",
+        "Tar"
+      ],
+      [
+        "First Emblem",
+        "Yin-Yang Symbol"
+      ],
+      [
+        "Anthropomorphic Pineapple Drivers (image)",
+        "Outdoor Setting"
+      ],
+      [
+        "Document Formatting",
+        "discarded_page_number_or_label_6 (discarded)"
+      ],
+      [
+        "Mean Squared Error Loss",
+        "Stage Two Composite Loss Function (equation)"
+      ],
+      [
+        "ImgEdit Benchmark",
+        "Instruct-P2P"
+      ],
+      [
+        "Frozen CLIP",
+        "Reconstruction and Understanding Performance Comparison of UniLIP vs. Frozen CLIP (table)"
+      ],
+      [
+        "Discarded Content",
+        "Preprint. Under Review."
+      ],
+      [
+        "Vision-Language Models",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Academic Manuscript",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "Document Structure",
+        "page_number_13_marker (discarded)"
+      ],
+      [
+        "Stage Two Composite Loss Function (equation)",
+        "UniLIP"
+      ],
+      [
+        "MMB",
+        "UniLIP-3B"
+      ],
+      [
+        "Concrete Surface",
+        "Red Motorcycle on Concrete Surface (image)"
+      ],
+      [
+        "UniLIP Ablation Studies",
+        "discarded_page_number_artifact_17 (discarded)"
+      ],
+      [
+        "Discarded Content",
+        "Transformation Rules"
+      ],
+      [
+        "Editorial Markup",
+        "Empty_discarded_annotation_marker_page_21 (discarded)"
+      ],
+      [
+        "Original CLIP Features",
+        "UniLIP Reconstruction Training Diagram (image)"
+      ],
+      [
+        "Image Generation",
+        "Stage Two Composite Loss Function (equation)"
+      ],
+      [
+        "Discarded Content",
+        "Figure 10"
+      ],
+      [
+        "CLIP Fine-Tuning",
+        "manuscript_status_watermark (discarded)"
+      ],
+      [
+        "Reconstruction and Understanding Performance Comparison of UniLIP vs. Frozen CLIP (table)",
+        "Two-Stage Training"
+      ],
+      [
+        "Ablation Study of Reconstruction Training Strategies in UniLIP (table)",
+        "Reconstruction Training Strategies"
+      ],
+      [
+        "Sana",
+        "Stage Two Composite Loss Function (equation)"
+      ],
+      [
+        "Mean Squared Error Loss",
+        "Stage 1 Reconstruction Loss (equation)"
+      ],
+      [
+        "Image Reconstruction",
+        "Meerkats"
+      ],
+      [
+        "Panel 3",
+        "Pumpkin Lantern"
+      ],
+      [
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)",
+        "UniLIP-1B"
+      ],
+      [
+        "Peer Review",
+        "Preprint"
+      ],
+      [
+        "Reconstruction and Understanding Performance Comparison of UniLIP vs. Frozen CLIP (table)",
+        "Zhu Et Al."
+      ],
+      [
+        "Pixel Decoder",
+        "UniLIP Image Reconstruction Equation (equation)"
+      ],
+      [
+        "Table 3",
+        "Visual Understanding Benchmarks"
+      ],
+      [
+        "Autumn Forest Panorama (image)",
+        "Trees"
+      ],
+      [
+        "Research Conclusion",
+        "Table 8"
+      ],
+      [
+        "Document Processing",
+        "orphaned_citation_marker_14 (discarded)"
+      ],
+      [
+        "OpenUni-L",
+        "Table 12: Evaluation of text-to-image generation ability on GenEval benchmark (table)"
+      ],
+      [
+        "Skateboard",
+        "Skateboarder"
+      ],
+      [
+        "UniLIP-1B",
+        "Visual Understanding Performance Comparison (table)"
+      ],
+      [
+        "UniLIP",
+        "preprint_status_notice_page20 (discarded)"
+      ],
+      [
+        "Discarded Content",
+        "Page 15"
+      ],
+      [
+        "UniLIP-1B",
+        "World Knowledge Reasoning"
+      ],
+      [
+        "Multimodal Learning",
+        "Scholarly Work"
+      ],
+      [
+        "Pixel Decoder",
+        "UniLIP"
+      ],
+      [
+        "Harmon-1.5B",
+        "UniLIP-1B"
+      ],
+      [
+        "Diffusion Modeling",
+        "manuscript_status_watermark (discarded)"
+      ],
+      [
+        "Two-Stage Training Methodology",
+        "manuscript_status_notice (discarded)"
+      ],
+      [
+        "Bounding Box Coordinates",
+        "Document Layout"
+      ],
+      [
+        "Cartoon Mountain Scene With Smiling Clouds",
+        "Qualitative Results of Image Generation and Editing (image)"
+      ],
+      [
+        "Discarded Content Analysis",
+        "preprint_status_disclaimer (discarded)"
+      ],
+      [
+        "Playground-V2.5",
+        "Table_13_WISE_Knowledge_Reasoning_Comparison (table)"
+      ],
+      [
+        "Numeric Character 3",
+        "discarded_section_number_3 (discarded)"
+      ],
+      [
+        "Discarded Content Analysis",
+        "Preprint. Under Review."
+      ],
+      [
+        "Publication Status",
+        "preprint_status_disclaimer (discarded)"
+      ],
+      [
+        "Li et al.",
+        "Table_13_WISE_Knowledge_Reasoning_Comparison (table)"
+      ],
+      [
+        "Comparative Analysis Of Frozen Clip Vs. Unilip",
+        "Original Image"
+      ],
+      [
+        "ImgEdit",
+        "Reference Image Encoder"
+      ],
+      [
+        "Outdoor Park",
+        "Skateboarding Action Series (image)"
+      ],
+      [
+        "Discarded Content Analysis",
+        "Reproducibility Statement"
+      ],
+      [
+        "DiT",
+        "Dual-Condition Architecture for Image Editing (diagram)"
+      ],
+      [
+        "CLIP-Based Image Reconstruction",
+        "VILA-U"
+      ],
+      [
+        "Janus-Pro",
+        "Visual Understanding Performance Comparison (table)"
+      ],
+      [
+        "Composite Image",
+        "Fifth Painting"
+      ],
+      [
+        "Gray Tabby Cat",
+        "Visual Comparison"
+      ],
+      [
+        "Formatting Artifact",
+        "empty_discarded_segment_page9_marker (discarded)"
+      ],
+      [
+        "Blossom Trees",
+        "Shed in Blossom Garden (image)"
+      ],
+      [
+        "Counting",
+        "GenEval"
+      ],
+      [
+        "Reconstruction Loss",
+        "UniLIP Reconstruction Training Diagram (image)"
+      ],
+      [
+        "Chen Et Al.",
+        "Janus-4o"
+      ],
+      [
+        "Physics Knowledge",
+        "UniLIP-1B"
+      ],
+      [
+        "Diffusion Transformers",
+        "empty_citation_marker_discarded (discarded)"
+      ],
+      [
+        "ImgEdit Benchmark Performance Comparison (table)",
+        "Step1X-Edit"
+      ],
+      [
+        "Self-Distillation Approach",
+        "UniLIP"
+      ],
+      [
+        "Continuous Features",
+        "UniLIP"
+      ],
+      [
+        "Ablation Study of Image Tokenizers for Reference and Target Images (table)",
+        "WISE"
+      ],
+      [
+        "Mathematical Equation",
+        "Stage Two Composite Loss Function (equation)"
+      ],
+      [
+        "MME-P",
+        "UniLIP-1B"
+      ],
+      [
+        "Urban Area",
+        "Wet Pavement"
+      ],
+      [
+        "Bounding Box",
+        "orphaned_page_number_9 (discarded)"
+      ],
+      [
+        "GenEval Overall",
+        "UniLIP-3B"
+      ],
+      [
+        "Gray Tabby Cat",
+        "Serene Nature Scene"
+      ],
+      [
+        "Reconstruction Training Loss and Performance Curves (scientific figure)",
+        "rFID"
+      ],
+      [
+        "First Painting",
+        "Modern Art Movements"
+      ],
+      [
+        "Metadata Note",
+        "Non Peer Reviewed Source"
+      ],
+      [
+        "Composite Animal Image",
+        "Zebra"
+      ],
+      [
+        "CLIP",
+        "Catastrophic Failure In Understanding"
+      ],
+      [
+        "Bounding Box Coordinates",
+        "discarded_page_number_2 (discarded)"
+      ],
+      [
+        "Preprint",
+        "arXiv"
+      ],
+      [
+        "MSE",
+        "Section C.3"
+      ],
+      [
+        "Scholarly Work",
+        "preprint_status_notice (discarded)"
+      ],
+      [
+        "MMVP",
+        "UniLIP-3B"
+      ]
+    ],
+    "count": 1866,
+    "update_time": 1762406423,
+    "_id": "doc-77afaa93194a01207de42e866b0e6f44"
+  },
+  "doc-7b276fd81a1ae6e30cfee1f370d39ac5": {
+    "relation_pairs": [
+      [
+        "Derivative Works",
+        "Work"
+      ],
+      [
+        "AS IS Basis",
+        "Work"
+      ],
+      [
+        "Software",
+        "Xml-Rpc Client Interface"
+      ],
+      [
+        "Contributor",
+        "Work"
+      ],
+      [
+        "Mimalloc",
+        "Redistribution Of Source Code"
+      ],
+      [
+        "Cathedral City",
+        "Lance Ellinghouse"
+      ],
+      [
+        "Cnri's License Agreement",
+        "Handle Identifier 1895.22/1013"
+      ],
+      [
+        "Python",
+        "Python Software Foundation"
+      ],
+      [
+        "Contributor",
+        "Patent License"
+      ],
+      [
+        "Mark Adler",
+        "Zlib"
+      ],
+      [
+        "Freebsd",
+        "Jeffrey Roberson"
+      ],
+      [
+        "Mojam Media, Inc.",
+        "Software"
+      ],
+      [
+        "Modules/Zstd",
+        "Zstandard"
+      ],
+      [
+        "Asyncio",
+        "Redistribution In Binary Form"
+      ],
+      [
+        "Mojam Media, Inc.",
+        "Skip Montanaro"
+      ],
+      [
+        "Software License",
+        "Timothy O'Malley"
+      ],
+      [
+        "WIDE Project",
+        "getaddrinfo"
+      ],
+      [
+        "Makoto Matsumoto",
+        "Takuji Nishimura"
+      ],
+      [
+        "Keio",
+        "W3C"
+      ],
+      [
+        "Licensor",
+        "Trademark Use"
+      ],
+      [
+        "ERCIM",
+        "W3C"
+      ],
+      [
+        "Libmpdec",
+        "Limitation Of Liability"
+      ],
+      [
+        "Contribution",
+        "Contributor"
+      ],
+      [
+        "C14N 2.0",
+        "W3C"
+      ],
+      [
+        "Asyncio",
+        "No Warranty"
+      ],
+      [
+        "Marek Majkowski",
+        "SipHash24"
+      ],
+      [
+        "Christian Heimes",
+        "Software"
+      ],
+      [
+        "Random Module",
+        "Software License"
+      ],
+      [
+        "California Republic",
+        "United States Of America"
+      ],
+      [
+        "Derivative Work",
+        "Gnu General Public License"
+      ],
+      [
+        "California Republic",
+        "Cathedral City"
+      ],
+      [
+        "Cnri's License Agreement",
+        "Url Http://hdl.handle.net/1895.22/1013"
+      ],
+      [
+        "Redistribution",
+        "You"
+      ],
+      [
+        "Documentation",
+        "Software"
+      ],
+      [
+        "Derivative Work",
+        "Python 1.6.1"
+      ],
+      [
+        "PSF License Version 2",
+        "Zero-Clause BSD License"
+      ],
+      [
+        "Bsd License",
+        "Pyzstd"
+      ],
+      [
+        "Asyncio",
+        "Limitation Of Liability"
+      ],
+      [
+        "Python 1.6.1",
+        "Stichting Mathematisch Centrum"
+      ],
+      [
+        "Mimalloc",
+        "Redistribution In Binary Form"
+      ],
+      [
+        "Timothy O'Malley",
+        "http.cookies"
+      ],
+      [
+        "Dtoa",
+        "Lucent Technologies"
+      ],
+      [
+        "Jean-Philippe Aumasson",
+        "SipHash24"
+      ],
+      [
+        "Mersenne Twister",
+        "Takuji Nishimura"
+      ],
+      [
+        "Risk",
+        "User"
+      ],
+      [
+        "Ma Lin",
+        "Pyzstd"
+      ],
+      [
+        "PSF License Version 2",
+        "Python 3.8.6"
+      ],
+      [
+        "Software",
+        "Zooko O'Whielacronx"
+      ],
+      [
+        "Libmpdec",
+        "Redistribution In Binary Form"
+      ],
+      [
+        "SipHash24",
+        "Software"
+      ],
+      [
+        "Limitation of Liability",
+        "Work"
+      ],
+      [
+        "Copyright Notice",
+        "Software"
+      ],
+      [
+        "Init Genrand",
+        "Mersenne Twister"
+      ],
+      [
+        "Mimalloc",
+        "No Warranty"
+      ],
+      [
+        "Expat",
+        "Pyexpat"
+      ],
+      [
+        "Libmpdec",
+        "Stefan Krah"
+      ],
+      [
+        "Software",
+        "Timothy O'Malley"
+      ],
+      [
+        "Data Compression",
+        "Zlib"
+      ],
+      [
+        "Cwi",
+        "Stichting Mathematisch Centrum"
+      ],
+      [
+        "Libmpdec",
+        "No Warranty"
+      ],
+      [
+        "Python",
+        "Python 1.6.1"
+      ],
+      [
+        "Cwi",
+        "Jack Jansen"
+      ],
+      [
+        "Endorsement Restriction",
+        "Libmpdec"
+      ],
+      [
+        "Lib/Compression/Zstd",
+        "Zstandard"
+      ],
+      [
+        "License",
+        "Work"
+      ],
+      [
+        "Disclaimer of Warranty",
+        "Work"
+      ],
+      [
+        "Cnri's License Agreement",
+        "Corporation For National Research Initiatives"
+      ],
+      [
+        "WIDE Project",
+        "getnameinfo"
+      ],
+      [
+        "Ctypes",
+        "Libffi"
+      ],
+      [
+        "Cfuhash",
+        "Redistribution"
+      ],
+      [
+        "MIT",
+        "W3C"
+      ],
+      [
+        "Contributor",
+        "Liability"
+      ],
+      [
+        "Python",
+        "Python 3.8.6"
+      ],
+      [
+        "Dtoa",
+        "Strtod"
+      ],
+      [
+        "Pyexpat",
+        "Thai Open Source Software Center Ltd"
+      ],
+      [
+        "Apache License Version 2.0",
+        "Software"
+      ],
+      [
+        "James Knight",
+        "Software"
+      ],
+      [
+        "Software",
+        "Twisted Matrix Laboratories"
+      ],
+      [
+        "Cnri's License Agreement",
+        "Federal Intellectual Property Law Of The United States"
+      ],
+      [
+        "Lucent Technologies",
+        "Strtod"
+      ],
+      [
+        "Jean-Loup Gailly",
+        "Zlib"
+      ],
+      [
+        "Licensee",
+        "Python 1.6.1"
+      ],
+      [
+        "Global Unbounded Sequences",
+        "Subr Smr.C"
+      ],
+      [
+        "Microsoft Corporation",
+        "Mimalloc"
+      ],
+      [
+        "Secret Labs Ab",
+        "Xml-Rpc Client Interface"
+      ],
+      [
+        "Mersenne Twister",
+        "Random Module"
+      ],
+      [
+        "Libffi",
+        "Red Hat"
+      ],
+      [
+        "Cwi",
+        "Software"
+      ],
+      [
+        "BeOpen Python License",
+        "BeOpen.Com"
+      ],
+      [
+        "Corporation For National Research Initiatives",
+        "PSF License Version 2"
+      ],
+      [
+        "Corporation For National Research Initiatives",
+        "Python 1.6.1"
+      ],
+      [
+        "PSF License Version 2",
+        "Python Software Foundation"
+      ],
+      [
+        "BeOpen.Com",
+        "Python 2.0"
+      ],
+      [
+        "Asyncio",
+        "Uvloop"
+      ],
+      [
+        "Samuel Neves",
+        "SipHash24"
+      ],
+      [
+        "BeOpen Python License",
+        "Python 2.0"
+      ],
+      [
+        "Cnri's License Agreement",
+        "Law Of The Commonwealth Of Virginia"
+      ],
+      [
+        "Documentation",
+        "Timothy O'Malley"
+      ],
+      [
+        "Sam Rushing",
+        "Software License"
+      ],
+      [
+        "Contributor",
+        "Copyright License"
+      ],
+      [
+        "Makoto Matsumoto",
+        "Mersenne Twister"
+      ],
+      [
+        "C14N 2.0",
+        "Endorsement Restriction"
+      ],
+      [
+        "Software License",
+        "WIDE Project"
+      ],
+      [
+        "Beihang",
+        "W3C"
+      ],
+      [
+        "Lance Ellinghouse",
+        "Software"
+      ],
+      [
+        "Python Documentation",
+        "Zero-Clause Bsd License"
+      ],
+      [
+        "Software",
+        "Stichting Mathematisch Centrum"
+      ],
+      [
+        "Autonomous Zones Industries, Inc.",
+        "Software"
+      ],
+      [
+        "Pyzstd",
+        "Zstandard"
+      ],
+      [
+        "Asyncio",
+        "MagicStack Inc"
+      ],
+      [
+        "Libmpdec",
+        "Redistribution Of Source Code"
+      ],
+      [
+        "Doug White",
+        "Software"
+      ],
+      [
+        "Fredrik Lundh",
+        "Xml-Rpc Client Interface"
+      ],
+      [
+        "Daan Leijen",
+        "Mimalloc"
+      ],
+      [
+        "Init By Array",
+        "Mersenne Twister"
+      ],
+      [
+        "MIT License",
+        "Software"
+      ],
+      [
+        "Sam Rushing",
+        "test.support.asyncore"
+      ],
+      [
+        "Python",
+        "Python 2.0"
+      ],
+      [
+        "Python 2.2 License",
+        "Software"
+      ],
+      [
+        "Software",
+        "Test_Epoll"
+      ],
+      [
+        "Bioreason, Inc.",
+        "Software"
+      ],
+      [
+        "Sam Rushing",
+        "test.support.asynchat"
+      ],
+      [
+        "Kqueue",
+        "Software"
+      ],
+      [
+        "Select Kqueue",
+        "Software"
+      ],
+      [
+        "Binascii Module",
+        "Software"
+      ],
+      [
+        "Automatrix, Inc.",
+        "Software"
+      ],
+      [
+        "Asyncio",
+        "Redistribution Of Source Code"
+      ],
+      [
+        "Clark Cooper",
+        "Pyexpat"
+      ],
+      [
+        "Automatrix, Inc.",
+        "Skip Montanaro"
+      ],
+      [
+        "Cnri's License Agreement",
+        "Licensee"
+      ],
+      [
+        "Dan Bernstein",
+        "SipHash24"
+      ],
+      [
+        "Global Unbounded Sequences",
+        "Jeffrey Roberson"
+      ],
+      [
+        "Licensor",
+        "Work"
+      ],
+      [
+        "Permission Notice",
+        "Software"
+      ],
+      [
+        "Magicstack Inc",
+        "Software"
+      ],
+      [
+        "Limitation Of Liability",
+        "Mimalloc"
+      ],
+      [
+        "Jack Jansen",
+        "Software"
+      ],
+      [
+        "Copyright Notice",
+        "Corporation For National Research Initiatives"
+      ]
+    ],
+    "count": 138,
+    "create_time": 1762411422,
+    "update_time": 1762411422,
+    "_id": "doc-7b276fd81a1ae6e30cfee1f370d39ac5"
+  }
+}
